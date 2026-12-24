@@ -1,0 +1,30 @@
+% Paste into the "Proposed Methodology and Algorithm" section (IEEE: use \begin{equation} numbering)
+\begin{equation}\label{eq:cos}
+\mathrm{sim}_i = \max\!\bigl(0,\ \cos(\mathbf{e}_q,\mathbf{e}_{t_i})\bigr)
+\end{equation}
+\begin{equation}\label{eq:rec}
+\mathrm{rec}_i = \exp\!\bigl(-(t_{now}-t_i)/\tau\bigr)
+\end{equation}
+\begin{equation}\label{eq:phi}
+\varphi(q) = 0.5\,c(q) + 0.5\,s(q)
+\end{equation}
+\begin{equation}\label{eq:fol}
+\mathrm{fol}_i = \begin{cases}\varphi(q) & \text{if } i \text{ is among the last } L \text{ turns}\\ 0 & \text{otherwise}\end{cases}
+\end{equation}
+\begin{equation}\label{eq:usr}
+\mathrm{usr}_i = \mathbb{1}[\,u_i = u_q\,]
+\end{equation}
+\begin{equation}\label{eq:score}
+S_i = w_{s}\,\mathrm{sim}_i + w_{r}\,\mathrm{rec}_i + w_{f}\,\mathrm{fol}_i + w_{u}\,\mathrm{usr}_i,
+\qquad w_\bullet \ge 0,\ \ \textstyle\sum w_\bullet = 1
+\end{equation}
+\begin{equation}\label{eq:select}
+\mathcal{H}_q = \operatorname{chron}\Bigl(\mathrm{top}\text{-}m\{\,t_i : S_i \ge \theta\,\}\ \text{s.t.}\ \textstyle\sum_{t_i\in\mathcal{H}_q}\mathrm{tok}(t_i)\le B_h\Bigr)
+\end{equation}
+\begin{equation}\label{eq:retrieve}
+\mathcal{E}_q = \operatorname{top}\text{-}k_{c\in\mathcal{K}}\ \cos\bigl(\mathbf{e}(q\Vert \mathcal{H}_q^{user}),\ \mathbf{e}_c\bigr)
+\end{equation}
+% weight learning (dev set): choose (w, theta) maximising
+\begin{equation}\label{eq:obj}
+J(\mathbf{w},\theta)=\frac{1}{|D|}\sum_{d\in D}\Bigl[F_1\bigl(\mathcal{H}_q^{(d)},\mathcal{H}^{*(d)}\bigr)-\lambda\,\frac{\mathrm{tok}(\mathcal{H}_q^{(d)})}{B_h}\Bigr]
+\end{equation}

@@ -1,0 +1,6 @@
+discord.py>=2.3
+numpy
+sentence-transformers   # optional but recommended (real embeddings)
+openai                  # optional (OpenAI-compatible LLM backend)
+ragas                   # optional (real faithfulness / relevance metrics)
+python-dotenv
