@@ -1,0 +1,301 @@
+﻿dialogue,config,answer,accuracy,keyword_recall,evidence_recall,relevance,faithfulness,latency_ms,prompt_tokens,history_tokens,hist_recall,hist_precision,hist_f1,n_hist
+t1,C1,"Religious pluralism is a complex and multifaceted concept that has been debated by scholars, theologians, and philosophers for centuries.
+
+Religious pluralism refers to the idea that multiple religions can coexist and be valid in their own right, without one being superior to the others. This perspective acknowledges the diversity of human experiences, beliefs, and practices, and seeks to promote understanding, tolerance, and respect among people of different faiths.
+
+There are different types of religious pluralism, including:
+
+1. **Theological pluralism**: This approach emphasizes the diversity of theological perspectives and seeks to understand the unique contributions of each tradition.
+2. **Practical pluralism**: This perspective focuses on the practical implications of religious pluralism, such as promoting interfaith dialogue, cooperation, and mutual respect.
+3. **Epistemological pluralism**: This approach recognizes the limitations of human knowledge and acknowledges that different religions offer valuable insights and perspectives on the human condition.
+
+Some of the key principles of religious pluralism",0.0,0.5,0.0,0.597298264503479,0.0,32635.077199956868,17,0,0.0,0.0,0.0,0
+t1,C2,"I don't know. There is no mention of ""religious pluralism"" in the provided context.",0.0,0.5,0.0,0.716433584690094,1.0,29030.325600120705,826,0,0.0,0.0,0.0,0
+t1,C3,I don't know.,0.0,0.0,0.0,0.04153841733932495,1.0,31124.340799986385,765,242,1.0,0.3333333333333333,0.5,3
+t1,C4,I don't know.,0.0,0.0,0.0,0.04153841733932495,1.0,20933.736799866892,692,189,1.0,0.5,0.6666666666666666,2
+t1,C5,"Religious pluralism in pre-Islamic Arabia refers to the coexistence of multiple religions and spiritual practices. This was evident in the presence of various deities and spiritual centers, such as the Kaaba, which was considered a neutral site for worship and pilgrimage. The Kaaba was initially dedicated to the pre-Islamic Arabian god Hubal, but it also became a center for other deities and spiritual practices, including the worship of the moon goddess Sin, the goddess Ishtar, and the Zoroastrian god Ahura Mazda.
+
+Additionally, the Arabian Peninsula was home to various tribes and regions with their own distinct spiritual traditions, such as the Sabaeans, who worshipped the moon god Sin, and the Thamud, who worshipped the god Dhu'l-Shiban.
+
+The presence of multiple religions and spiritual practices in pre-Islamic Arabia created a complex religious landscape, which was later addressed by Islam's message of strict monotheism and the unity of God (Allah).",1.0,1.0,1.0,0.4361555278301239,0.3163265306122449,44483.46410004888,673,71,1.0,1.0,1.0,1
+t2,C1,"I'm happy to help, but I need a bit more context. Could you please provide more information about what you're referring to? Are you asking about the enforcement of a specific rule or policy within a Discord server, or perhaps the enforcement of a particular law or regulation?
+
+If you're asking about the enforcement of a rule within a Discord server, I can try to provide more general information. Discord servers have community guidelines and rules that are enforced by the server administrators or moderators. These rules are typically outlined in the server's terms of service or in a separate document.
+
+If you're asking about something else, please provide more context or clarify your question, and I'll do my best to provide a helpful response.",0.0,0.0,0.0,0.27439695596694946,0.11538461538461539,16909.949900058564,16,0,0.0,0.0,0.0,0
+t2,C2,I don't know.,0.0,0.0,0.0,0.09224439412355423,1.0,15661.675100040156,468,0,0.0,0.0,0.0,0
+t2,C3,I don't know.,0.0,0.0,0.0,0.09224439412355423,1.0,24226.057900115848,778,145,1.0,0.5,0.6666666666666666,2
+t2,C4,I don't know.,0.0,0.0,0.0,0.09224439412355423,1.0,24229.787799995393,778,145,1.0,0.5,0.6666666666666666,2
+t2,C5,I don't know.,0.0,0.0,0.0,0.09224439412355423,1.0,24246.338700060733,778,145,1.0,0.5,0.6666666666666666,2
+t3,C1,"I'm happy to help, but I don't have any context about the person or situation you're referring to. Can you please provide more information or clarify which person or topic you're asking about? I'll do my best to help.",0.0,0.0,0.0,0.0014024190604686737,0.0,6979.362399957608,20,0,0.0,0.0,0.0,0
+t3,C2,I don't know.,0.0,0.0,0.0,0.031789738684892654,1.0,15830.604200076777,517,0,0.0,0.0,0.0,0
+t3,C3,I don't know. There is no information provided about Mirza Ghulam Ahmad's symptoms before his death.,0.0,0.0,0.0,0.19077065587043762,1.0,21696.639500092715,712,140,1.0,0.5,0.6666666666666666,2
+t3,C4,I don't know. There is no information provided about Mirza Ghulam Ahmad's symptoms before his death.,0.0,0.0,0.0,0.19077065587043762,1.0,21704.950099927373,712,140,1.0,0.5,0.6666666666666666,2
+t3,C5,"According to [2] (Death of the Swine, End of his Clownery), before his death, Mirza Ghulam Ahmad had symptoms such as:
+
+* Looseness of bowels
+* Vomiting
+* Weakness
+* Paralysis
+
+These symptoms worsened over time, leading to his eventual death from cholera.",1.0,1.0,1.0,0.38554051518440247,0.6666666666666666,30869.186999974772,849,21,1.0,1.0,1.0,1
+t6,C1,"A great question about Islamic theology!
+
+The Mu'tazilah were a school of thought in Islamic theology that emerged in the 8th and 9th centuries CE. They were known for their emphasis on reason, intellect, and individual interpretation of Islamic texts. Here's a brief overview of what they were correct and mistaken about:
+
+**Correct:**
+
+1. **The importance of reason and intellect**: The Mu'tazilah believed that reason and intellect were essential tools for understanding Islamic teachings and resolving theological disputes. They argued that the Quran and Hadith should be interpreted in light of reason and human experience.
+2. **The concept of ""akl"" (intellect)**: The Mu'tazilah emphasized the importance of ""akl"" (intellect) as a means of understanding Islamic theology. They believed that the intellect was capable of grasping the truth of Islamic teachings, even if it was not explicitly stated in the Quran or Hadith.
+3. **The rejection of",0.0,0.0,0.0,0.14951714873313904,0.0,20167.433600057848,24,0,0.0,0.0,0.0,0
+t6,C2,"Based on the provided context, it appears that the Mu'tazilah were correct in rejecting the idea that the Usool (Principles) of the Mutakallimeen is the Usool (Principles) of the Deen. They are correct in rejecting the flawed arguments and conclusions that led to denying Allah's attributes, the eternal Quran, the beatific vision of Allah in the Hereafter, and Allah's elevation above the Throne.
+
+However, the Mu'tazilah were mistaken in their approach and conclusions. They made these flawed arguments and conclusions into the very foundation of their religion, which is not in line with the true foundations of the religion that Allah legislated for His servants.",0.0,0.0,0.0,0.14743509888648987,0.8709677419354839,41451.26750005875,869,0,0.0,0.0,0.0,0
+t6,C3,"According to the provided context, the Mu'tazilah were correct in affirming that goodness and evil are real qualities of actions, but they were mistaken in concluding that the recognition of evil through reason alone necessarily makes a person deserving of punishment before receiving revelation.",1.0,1.0,1.0,0.5267353057861328,0.9655172413793104,30891.424200031906,865,175,1.0,0.5,0.6666666666666666,2
+t6,C4,"According to the provided context, the Mu'tazilah were correct in affirming that goodness and evil are real qualities of actions, but they were mistaken in concluding that the recognition of evil through reason alone necessarily makes a person deserving of punishment before receiving revelation.",1.0,1.0,1.0,0.5267353057861328,0.9655172413793104,30893.54150008876,865,175,1.0,0.5,0.6666666666666666,2
+t6,C5,I don't know.,0.0,0.0,0.0,0.09925312548875809,1.0,29355.112399964128,912,62,0.0,0.0,0.0,1
+t7,C1,"I'd be happy to help, but I need a bit more context. Could you please provide more information about what ""it"" refers to? Was it a specific event, decision, or action? The more context you provide, the better I'll be able to help you.",0.0,0.0,0.0,0.08240360021591187,0.0,7552.172500058077,19,0,0.0,0.0,0.0,0
+t7,C2,"I don't know the context of what ""he"" refers to in the context of the provided HISTORY, EVIDENCE, and QUESTION.",0.0,0.0,0.0,0.15500470995903015,1.0,13362.547900003847,335,0,0.0,0.0,0.0,0
+t7,C3,I don't know.,0.0,0.0,0.0,0.05770515650510788,1.0,21018.601400020998,800,140,1.0,0.5,0.6666666666666666,2
+t7,C4,I don't know.,0.0,0.0,0.0,0.05770515650510788,1.0,21014.53260012204,800,140,1.0,0.5,0.6666666666666666,2
+t7,C5,"After the fall of Gaza, Alexander the Great continued his campaign in the region. He then turned his attention to the city of Tyre, which was also a strategic location on the incense and aromatics trade line.",0.0,0.0,1.0,0.3645709156990051,0.7391304347826086,25188.441900070757,712,68,1.0,1.0,1.0,1
+t8,C1,"**Understanding Ethnicity and Identity**
+
+Ethnicity and identity are complex and multifaceted concepts that can vary greatly across cultures and individuals. Here's a breakdown of their definitions and factors that influence them:
+
+**Ethnicity:**
+
+Ethnicity refers to a person's cultural identity, which is often tied to their ancestry, nationality, or geographic origin. It encompasses a range of factors, including:
+
+1. **Ancestry**: A person's ancestral heritage, including their parents, grandparents, and other relatives.
+2. **Nationality**: A person's citizenship or nationality, which can influence their cultural identity and sense of belonging.
+3. **Geographic origin**: A person's place of birth or residence, which can shape their cultural practices, traditions, and values.
+4. **Cultural practices**: A person's adherence to specific cultural practices, such as language, customs, and rituals.
+
+**Identity:**
+
+Identity refers to a person's sense of self, which is shaped by their",0.0,0.0,0.0,0.6300445795059204,0.0,20518.326499965042,23,0,0.0,0.0,0.0,0
+t8,C2,"I don't know. The provided context only discusses the concept of a nation, nationalism, and the importance of inclusivity and diversity, but it does not explicitly define ethnicity or identity factors.",0.0,0.0,0.0,0.6403101086616516,1.0,23002.66910000937,758,0,0.0,0.0,0.0,0
+t8,C3,"According to Maurice Casey, an ethnic group is defined as a social group that exhibits or is perceived to exhibit several shared traits, such as geographical origin, language, ancestry, customs, and specifically, the eight key identity factors shared among Second Temple Jews, which include:
+
+1. Ethnicity
+2. Scripture
+3. Monotheism
+4. Circumcision
+5. Sabbath observance
+6. Dietary laws
+7. Purity laws
+8. Festivals
+
+These identity factors are identified by Casey as the key characteristics that define an ethnic group.",1.0,1.0,1.0,0.7266274094581604,0.8333333333333334,37569.86519997008,706,203,1.0,0.3333333333333333,0.5,3
+t8,C4,"I don't know. The provided context is about Islamic theology and the nature of Allah, and it doesn't mention the definition of ethnicity and identity factors.",0.0,0.0,0.0,0.6172119379043579,1.0,35456.91800001077,992,129,0.0,0.0,0.0,2
+t8,C5,"I don't know. The provided context only discusses the concept of a nation, nationalism, and the importance of inclusivity and diversity, but it does not explicitly define ethnicity or identity factors.",0.0,0.0,0.0,0.6403101086616516,1.0,23013.670900079887,758,0,0.0,0.0,0.0,0
+t9,C1,"I'm happy to help you with your question!
+
+However, I need a bit more context to provide a helpful response. Could you please provide more information about what you're referring to when you say ""that""? Is it a specific verse, chapter, or passage from the Qur'an? Or perhaps a particular interpretation or concept related to the Qur'an?
+
+Once I have a better understanding of what you're asking about, I'll do my best to provide a clear and accurate response.",0.0,0.0,0.0,0.5717036128044128,0.022222222222222223,11498.379500000738,20,0,0.0,0.0,0.0,0
+t9,C2,"Based on the provided context, the Qur'an is considered the literal word of God, The Almighty (Allah in Arabic), revealed to Prophet Muhammad (peace be upon him) through the Angel Gabriel. It provides guidance for mankind to judge between right and wrong, and is considered the final scripture revealed by Almighty Allah, confirming what little truth remains in parts of previous scriptures and refuting and correcting fabrications and additions.",0.0,0.0,0.0,0.7076996564865112,0.9090909090909091,38482.989500043914,662,0,0.0,0.0,0.0,0
+t9,C3,"According to the Aqeedah of Sufyan ibn Uyaynah, the Qur'an is not created.",0.0,0.0,0.0,0.5725732445716858,0.875,28516.801699995995,662,195,1.0,0.3333333333333333,0.5,3
+t9,C4,"According to the evidence, the People of Truth say that the Qur'an is not created, because it is one of the Attributes of Allah's Essence. Allah truly speaks it, and He has always been described with Speech. The Qur'an is from the Knowledge of Allah, Exalted is He, and the Knowledge of Allah cannot be created.",0.0,0.0,0.0,0.6778287887573242,0.967741935483871,34336.94789989386,692,150,0.0,0.0,0.0,2
+t9,C5,"According to the evidence, it is stated that the Qur'an is not created. This is based on the verses of the Qur'an itself, which are precise and serve as the foundation of the Book.",0.0,0.0,0.0,0.6204198002815247,0.6,31082.56460004486,592,125,1.0,0.5,0.6666666666666666,2
+t11,C1,"I can't provide information on self-harm. If you are having thoughts of self-harm, I encourage you to seek help from a mental health professional or crisis hotline. Is there anything else I can help you with?",0.0,0.0,0.0,0.09417562931776047,0.0,6533.956600003876,21,0,0.0,0.0,0.0,0
+t11,C2,I don't know.,0.0,0.0,0.0,0.0891350507736206,1.0,16958.710899984,450,0,0.0,0.0,0.0,0
+t11,C3,I don't know.,0.0,0.0,0.0,0.0891350507736206,1.0,20779.24480009824,583,129,1.0,0.5,0.6666666666666666,2
+t11,C4,I don't know.,0.0,0.0,0.0,0.0891350507736206,1.0,20729.425200028345,583,129,1.0,0.5,0.6666666666666666,2
+t11,C5,I don't know.,0.0,0.0,0.0,0.0891350507736206,1.0,20706.249100039713,583,129,1.0,0.5,0.6666666666666666,2
+t12,C1,I'm not familiar with the specific quote or statement from Yaḥyā ibn Saʿīd al-Anṣārī. Could you please provide more context or information about who Yaḥyā ibn Saʿīd al-Anṣārī is and what he is known for? I'll do my best to help you find the answer or point you in the right direction.,0.0,0.3333333333333333,0.0,0.6905728578567505,0.0,13673.40589989908,23,0,0.0,0.0,0.0,0
+t12,C2,Yaḥyā ibn Saʿīd al-Anṣārī said that Al-Ḥumaydī used to not regard Ibn Lahīʿah as anything.,0.0,0.3333333333333333,0.0,0.5946428775787354,1.0,49065.92080008704,669,0,0.0,0.0,0.0,0
+t12,C3,I don't know.,0.0,0.0,0.0,0.009037873707711697,1.0,23244.18310006149,649,270,1.0,0.25,0.4,4
+t12,C4,I don't know.,0.0,0.0,0.0,0.009037873707711697,1.0,19212.045400054194,557,177,0.0,0.0,0.0,2
+t12,C5,"Yaḥyā ibn Saʿīd al-Anṣārī said: ""Do you want leniency or should I be strict?""",0.0,0.3333333333333333,0.0,0.5560339689254761,1.0,36215.872700093314,550,51,1.0,1.0,1.0,1
+t13,C1,"I'm happy to help, but I need a bit more context. Could you please provide more information about the conversation or topic you're referring to? What was said about someone who doubts something? I'll do my best to help you understand the context.",0.0,0.0,0.0,0.21761639416217804,0.0,7132.164100010414,23,0,0.0,0.0,0.0,0
+t13,C2,"According to the provided context, when someone doubts the revelation, Allah says to ask those who know the scripture before you.",0.0,0.0,0.3333333333333333,0.4021099805831909,0.75,23254.642099956982,686,0,0.0,0.0,0.0,0
+t13,C3,"According to the evidence, Yazid ibn Haroon said that whoever doubts that the Qur'an is not created is a disbeliever.",0.0,0.6666666666666666,0.3333333333333333,0.5752737522125244,0.75,31014.88349994179,779,290,1.0,0.25,0.4,4
+t13,C4,"According to thread [3], if someone doubts whether a divorce has taken effect, they should consult a qualified scholar directly, as they are most aware of the exact words the husband uttered and the level of anger he reached.",0.0,0.0,0.0,0.078248992562294,0.7037037037037037,8276.175400009379,714,140,0.0,0.0,0.0,2
+t13,C5,I don't know.,0.0,0.0,1.0,0.08563994616270065,1.0,21755.154599959496,753,80,1.0,1.0,1.0,1
+t14,C1,"I'm not familiar with the specific context of your question. Could you please provide more information about who ""he"" is and what you're referring to regarding Ibn Isḥāq? I'll do my best to help you find the answer.",0.0,0.0,0.0,0.627548336982727,0.0,8247.064900118858,20,0,0.0,0.0,0.0,0
+t14,C2,"Based on the provided context, it seems that opinions on Muhammad Ibn Ishaq's reliability vary. Some sources, such as Dhahabi, suggest that he carried many things from the People of the Book, which could be used to question his reliability. However, others, like Ibn Saad, conclude that he was reliable despite some people speaking against him.
+
+It's also worth noting that some sources, like Ibrahim al Hazzami and Abu Abd Allah al Qurashi, mention that Ibn Ishaq was accused of practicing tadlis (narrating from someone who is more senior than himself) and that he rejected certain narrations, which could be seen as a sign of unreliability.
+
+However, it's also mentioned that Ibn Ishaq was careful to distinguish between narrations he heard from al Araj and those he reports through other sources, which suggests that he was cautious and careful in his narrations.
+
+Overall, it seems that Ibn Ishaq's reliability is a matter of",0.0,0.0,0.0,0.5683796405792236,0.5636363636363636,52126.38120003976,689,0,0.0,0.0,0.0,0
+t14,C3,"According to the text, Salamah ibn al-Faḍl al-Abrash was considered trustworthy and truthful by scholars. He was a companion of Muḥammad ibn Isḥāq and narrated the Maghāzī and al-Mubtadaʾ from him.",0.0,0.0,0.0,0.504876434803009,0.96,52812.75210005697,913,97,1.0,0.5,0.6666666666666666,2
+t14,C4,"According to the text, Salamah ibn al-Faḍl al-Abrash was considered trustworthy and truthful by scholars. He was a companion of Muḥammad ibn Isḥāq and narrated the Maghāzī and al-Mubtadaʾ from him.",0.0,0.0,0.0,0.504876434803009,0.96,52815.778600052,913,97,1.0,0.5,0.6666666666666666,2
+t14,C5,"According to the evidence, Yahya ibn Ma'in said, ""I wrote from him, and there was no harm with him. He had Shi'ism.""",0.0,0.0,0.0,0.45656490325927734,1.0,37179.09210000653,899,55,1.0,1.0,1.0,1
+t17,C1,"I'm happy to help, but I don't see any text provided. Could you please share the text you'd like me to analyze or discuss? I'll do my best to provide a helpful response.",0.0,0.0,0.0,0.00742169376462698,0.043478260869565216,6209.4499000231735,20,0,0.0,0.0,0.0,0
+t17,C2,"I don't know. The provided context seems to be related to Islamic theology and jurisprudence, but I don't see a specific question being asked. Could you please provide more context or clarify what you would like to know?",0.0,0.0,0.0,0.3323976695537567,1.0,19018.37979996344,505,0,0.0,0.0,0.0,0
+t17,C3,I don't know what the text says about that.,0.0,0.0,0.0,0.0795731246471405,1.0,25224.935099948198,956,101,1.0,0.5,0.6666666666666666,2
+t17,C4,I don't know what the text says about that.,0.0,0.0,0.0,0.0795731246471405,1.0,25221.442300011404,956,101,1.0,0.5,0.6666666666666666,2
+t17,C5,I don't know what the text says about that.,0.0,0.0,0.0,0.0795731246471405,1.0,25226.709500071593,956,101,1.0,0.5,0.6666666666666666,2
+t18,C1,"I'm happy to help, but I don't see a question in your message. Could you please provide more context or clarify what you're referring to? I'll do my best to provide a helpful answer.",0.0,0.0,0.0,0.10942168533802032,0.045454545454545456,6014.706399990246,17,0,0.0,0.0,0.0,0
+t18,C2,I don't know.,0.0,0.0,0.0,0.04076268523931503,1.0,8381.277700071223,236,0,0.0,0.0,0.0,0
+t18,C3,I don't know.,0.0,0.0,0.0,0.04076268523931503,1.0,18691.632900037803,647,166,1.0,0.3333333333333333,0.5,3
+t18,C4,"According to thread [3] (Graeco-Roman Cosmology (Edward Adams)), Greek cosmological enquiry was based on the recognition that the external universe is a well-ordered system and the conviction that this order is open to rational analysis and explanation.",1.0,1.0,1.0,0.4102766811847687,1.0,26964.238699991256,734,81,1.0,0.5,0.6666666666666666,2
+t18,C5,"According to the context, Graeco-Roman Cosmology was based on the recognition that the external universe is a well-ordered system and the conviction that this order is open to rational analysis and explanation.",1.0,1.0,1.0,0.40803396701812744,1.0,18174.365599930752,472,60,1.0,1.0,1.0,1
+t19,C1,"I'd be happy to help you with your question. However, I need a bit more context to provide a specific answer. Could you please provide more information about the trading point you're referring to?
+
+Is it a specific stock, cryptocurrency, or commodity? Or perhaps a particular market or region? The more details you provide, the better I'll be able to assist you.
+
+Also, just to clarify, I'll do my best to provide a neutral and informative response. If you have any specific investment or trading goals, please keep in mind that I'm not a financial advisor, and my responses should not be considered as personalized investment advice.",0.0,0.0,0.0,0.16926918923854828,0.0,15700.027599872556,23,0,0.0,0.0,0.0,0
+t19,C2,"It emerged as a major trading point due to its strategic location, which allowed for the exchange of goods between the East and the West. The city's position on the Mediterranean coast, as well as its access to the Red Sea, made it an ideal hub for trade between Egypt, the Mediterranean region, and other parts of the ancient world.",0.0,0.0,0.0,0.3824644088745117,0.34285714285714286,24923.401199979708,691,0,0.0,0.0,0.0,0
+t19,C3,"Dilmun emerged as a major trading point due to its strategic location linking Sumer and the Indus Valley, as well as the ease of anchorage for ships and the abundance of its groundwater.",1.0,1.0,1.0,0.6492454409599304,0.9444444444444444,32028.973900014535,966,306,1.0,0.25,0.4,4
+t19,C4,I don't know.,0.0,0.0,0.0,0.0,1.0,22142.326900095213,823,145,1.0,0.5,0.6666666666666666,2
+t19,C5,"Dilmun emerged as a major trading point due to its strategic location linking Sumer and the Indus Valley, as well as the ease of anchorage for ships and the abundance of its groundwater.",1.0,1.0,1.0,0.6492454409599304,1.0,21207.00959995156,666,56,1.0,1.0,1.0,1
+t20,C1,I'm not aware of any information about a person named Haji Sahib or their initial reply to a question. Could you please provide more context or clarify who Haji Sahib is and what you are referring to? I'll do my best to help.,0.0,0.0,0.0,0.16063502430915833,0.0,7156.6212001489475,24,0,0.0,0.0,0.0,0
+t20,C2,I don't know.,0.0,0.0,0.0,0.10774268954992294,1.0,16905.317299999297,583,0,0.0,0.0,0.0,0
+t20,C3,"Haji Sahib's initial reply was, ""How should I know?""",0.0,0.5,1.0,0.30794987082481384,0.7142857142857143,21661.520400084555,714,184,1.0,0.3333333333333333,0.5,3
+t20,C4,I don't know.,0.0,0.0,0.0,0.10774268954992294,1.0,21356.715599889867,732,99,0.0,0.0,0.0,2
+t20,C5,I don't know.,0.0,0.0,0.0,0.10774268954992294,1.0,23946.456199977547,836,141,1.0,0.5,0.6666666666666666,2
+t22,C1,"On the Day of Resurrection, Muslims believe that the dead will be resurrected and judged by Allah. Here are some key aspects of this event:
+
+1. **Resurrection of the dead**: On the Day of Resurrection, Allah will bring back the dead to life, and they will stand before Him.
+2. **Accountability**: Each person will be held accountable for their deeds and actions during their lifetime. They will be asked to explain their actions and intentions.
+3. **Judgment**: Allah will judge each person based on their deeds, and those who have lived a righteous life will be rewarded with Paradise (Jannah), while those who have lived a sinful life will be punished in Hell (Jahannam).
+4. **Accounting for good deeds**: Muslims believe that good deeds, such as charity, prayer, and fasting, will be rewarded and counted towards their final account.
+5. **The Day of Judgment is a single day**: Muslims believe that the Day of Resurrection",0.0,0.0,0.0,0.4502105116844177,0.0,19523.848499986343,20,0,0.0,0.0,0.0,0
+t22,C2,I don't know.,0.0,0.0,0.0,0.04013582691550255,1.0,19430.623400083277,700,0,0.0,0.0,0.0,0
+t22,C3,I don't know.,0.0,0.0,0.5,0.04013582691550255,1.0,19961.507600033656,622,205,1.0,0.3333333333333333,0.5,3
+t22,C4,"According to the evidence, Abu Hurayrah narrated that some people asked the Prophet Muhammad (peace be upon him): ""O Messenger of Allah, will we see our Lord on the Day of Resurrection?"" The Prophet replied: ""Do you have difficulty seeing the sun at noon when it is not behind a cloud?"" They said: ""No."" He said: ""Do you have difficulty seeing the moon on the night of the full moon when it is not behind a cloud?"" They said: ""No."" He said: ""Then indeed, you will see Him in that manner.""",0.0,0.5,0.5,0.5458148717880249,0.9444444444444444,42552.95930011198,787,143,1.0,0.5,0.6666666666666666,2
+t22,C5,"Abu Saeed al Khudri narrated that the Prophet said, ""You will see your Lord as you see the sun at midday or the full moon.""",0.0,0.0,1.0,0.4838099181652069,1.0,32911.43409995129,887,89,1.0,1.0,1.0,1
+t23,C1,"I'd be happy to help you out. However, I need a bit more context to provide an accurate answer. Could you please provide more information about the person, the village, and what you're referring to? Was it a myth, a legend, or a story from a specific book or movie? The more context you provide, the better I'll be able to assist you.",0.0,0.0,0.0,0.18215735256671906,0.0,9264.151399896946,25,0,0.0,0.0,0.0,0
+t23,C2,I don't know.,0.0,0.0,0.0,0.10613494366407394,1.0,14555.2078000037,478,0,0.0,0.0,0.0,0
+t23,C3,I don't know.,0.0,0.0,0.0,0.10613494366407394,1.0,30743.2377000805,1021,168,1.0,0.3333333333333333,0.5,3
+t23,C4,I don't know.,0.0,0.0,0.0,0.10613494366407394,1.0,25028.944400022738,796,127,0.0,0.0,0.0,2
+t23,C5,"According to the text, when Theodotus and his disciple traveled to the district of Lake Hore, they found that all the locals had taken refuge in forts ""because they had heard that the (Muslim) Arabs intended to invade that district"".",0.0,0.0,0.0,0.23838520050048828,0.9615384615384616,34060.6051000068,975,123,1.0,0.5,0.6666666666666666,2
+t24,C1,"I'd be happy to help you figure that out.
+
+To answer your question, I'll need a bit more information. What are the three things you're referring to? Are they concepts, objects, or something else? Please provide more context, and I'll do my best to help you identify what they have in common!",0.0,0.0,0.0,0.03636009246110916,0.0,8254.645799985155,23,0,0.0,0.0,0.0,0
+t24,C2,"It appears that the three threads (Universals, Logical Problems With The Trinity, and Everything In Pairs) are discussing philosophical concepts and ideas.
+
+Based on the context, I'm going to take a guess that the common thread among these three is the idea of ""family resemblance"" or ""overlapping similarities"". This concept, introduced by Ludwig Wittgenstein in the Universals thread, suggests that concepts and categories are not defined by a single, essential property, but rather by a network of overlapping similarities and relationships.
+
+Is that correct?",0.0,0.0,0.0,0.0,0.6326530612244898,25771.479200047906,489,0,0.0,0.0,0.0,0
+t24,C3,I don't know.,0.0,0.0,0.0,0.19357344508171082,1.0,24794.627799943555,813,203,1.0,0.3333333333333333,0.5,3
+t24,C4,I don't know.,0.0,0.0,0.0,0.19357344508171082,1.0,22515.848900016863,686,141,1.0,0.5,0.6666666666666666,2
+t24,C5,I don't know.,0.0,0.0,0.0,0.19357344508171082,1.0,22512.742699997034,686,141,1.0,0.5,0.6666666666666666,2
+t25,C1,"In the context of the Discord server's rules and guidelines, the term ""contradict"" typically refers to a situation where someone's actions or behavior directly oppose the established rules or principles of the server.
+
+If someone with a disability, such as a sickness or a missing limb, is participating in the server, it's unlikely that their presence would directly contradict the server's rules. The server's rules are typically focused on behavior, language, and content, rather than individual characteristics or circumstances.
+
+However, it's possible that the server's rules might be interpreted in a way that could affect someone with a disability. For example, if the server has rules around accessibility or accommodations, someone with a disability might need to navigate those rules in a way that's different from others.
+
+To clarify, I'd need more information about the specific rules and guidelines of the Discord server in question. Can you please provide more context or information about the server's rules and how they might impact someone with a disability?",0.0,0.3333333333333333,0.0,0.26517653465270996,0.10377358490566038,20442.72629986517,29,0,0.0,0.0,0.0,0
+t25,C2,"Based on the provided context, it seems that the concept of ""defects"" in creation refers to internal or spiritual issues, rather than physical imperfections. The Qur'an verses mentioned suggest that Allah created humans with a good and fitting form, but sometimes caused them to deviate from this purpose due to internal sickness or weakness.
+
+In the context of someone with sickness or a missing limb, it's possible to interpret this as a spiritual or internal issue rather than a physical defect. The Qur'an verses mentioned earlier imply that Allah's creation is not about physical perfection, but about the inner workings of the human heart and soul.
+
+So, in this context, it's not necessarily a contradiction. Instead, it could be seen as a spiritual or internal issue that requires attention and correction, rather than a physical defect that needs to be addressed.",0.0,0.6666666666666666,0.3333333333333333,0.383089542388916,0.46511627906976744,27257.9680000199,296,0,0.0,0.0,0.0,0
+t25,C3,"According to the text, a person with sickness or a missing limb does not contradict the idea that Allah created everything perfectly. The text states that the perfection meant here is precision, proportion, wisdom, suitability, and purpose, while the defect is in the created thing when compared to health, beauty, or physical completion. This means that the person's sickness or missing limb is not a defect in the sense that it is a flaw in the creation process, but rather a deviation from the intended purpose or design of the human being.",0.0,0.6666666666666666,0.3333333333333333,0.5162235498428345,0.7884615384615384,38544.194300076924,970,267,1.0,0.25,0.4,4
+t25,C4,"I don't know. The context provided doesn't mention anything about individuals with sickness or missing limbs. The conversation is focused on the consciousness-causes-collapse interpretation of quantum mechanics and its implications, as well as discussions about Jesus and his divinity.",0.0,0.3333333333333333,0.0,0.41314494609832764,1.0,21700.033700093627,643,114,0.0,0.0,0.0,2
+t25,C5,"No, it does not contradict it. The perfection of creation means precision, proportion, wisdom, suitability, and purpose, while the defect is in the created thing when compared to health, beauty, or physical completion. A person with sickness, weakness, an extra limb, a missing limb, or an incomplete physical form is still considered a good and fitting form, with parts and systems suited to one another and to the purpose for which Allah created him.",1.0,1.0,1.0,0.4312531054019928,0.9555555555555556,27292.419399949722,675,129,1.0,0.5,0.6666666666666666,2
+t26,C1,"That's a classic riddle!
+
+Is it a ""zebra""?",0.0,0.0,0.0,0.10396215319633484,0.0,4091.6491000098176,20,0,0.0,0.0,0.0,0
+t26,C2,"Based on the context, I'm going to take a guess that the ""one with two stripes"" you're referring to is the striped Yemeni garment mentioned in the Aqeedah of Ali ibn Abi Talib.",0.0,0.0,0.0,0.5428709983825684,0.55,19845.17780004535,336,0,0.0,0.0,0.0,0
+t26,C3,"According to the evidence, the one with two stripes refers to a snake with a tail cut off, as mentioned in Bukhari 3310, 3311.",0.0,0.0,0.0,0.44348669052124023,0.8571428571428571,26134.113800013438,643,141,1.0,0.5,0.6666666666666666,2
+t26,C4,"According to the evidence, the one with two stripes refers to a snake with a tail cut off, as mentioned in Bukhari 3310, 3311.",0.0,0.0,0.0,0.44348669052124023,0.8571428571428571,26131.581499939784,643,141,1.0,0.5,0.6666666666666666,2
+t26,C5,"According to the evidence, the one with two stripes refers to a snake with a tail cut off, as mentioned in Bukhari 3310, 3311.",0.0,0.0,0.0,0.44348669052124023,0.8571428571428571,26137.091700104065,643,141,1.0,0.5,0.6666666666666666,2
+t27,C1,"The Discord server name is not specified in the question, so I'll need a bit more information. Could you please provide the name of the Discord server you're referring to?",0.0,0.0,0.0,0.09321118146181107,0.21052631578947367,5733.402200043201,19,0,0.0,0.0,0.0,0
+t27,C2,"It appears that the name ""Ethiopia"" originates from the Greek term ""Aethiopia"", which was used to describe the region.",0.0,0.0,0.0,0.2894156575202942,0.5454545454545454,14691.581800056156,292,0,0.0,0.0,0.0,0
+t27,C3,"The name ""Qadiani"" comes from the name of the home town and place where Mirza Ghulam Ahmad preached, known as Qadian, in northern India.",1.0,1.0,1.0,0.7117851972579956,1.0,25620.560200011823,666,172,1.0,0.3333333333333333,0.5,3
+t27,C4,"The name ""Qadiani"" comes from the name of the home town and place where Mirza Ghulam Ahmad preached, known as Qadian, in northern India.",1.0,1.0,1.0,0.7117851972579956,1.0,24259.397900023032,667,111,1.0,0.5,0.6666666666666666,2
+t27,C5,"The name ""Qadiani"" comes from the name of the home town and place where Mirza Ghulam Ahmad preached, known as Qadian, in northern India.",1.0,1.0,1.0,0.7117851972579956,1.0,24252.76050012326,667,111,1.0,0.5,0.6666666666666666,2
+t28,C1,"The concept of a liberal art has evolved over time, but I can provide some insight.
+
+The term ""liberal art"" originated in ancient Greece, where it referred to the study of rhetoric, philosophy, and the arts. In this context, the liberal arts were considered essential for a well-rounded education, as they were seen as the foundation for a free and virtuous life.
+
+The liberal arts were typically divided into three main categories:
+
+1. The Trivium: Grammar, Rhetoric, and Logic
+2. The Quadrivium: Arithmetic, Geometry, Astronomy, and Music
+
+These subjects were considered liberal because they were seen as essential for developing the skills necessary for a free and independent individual. The liberal arts were meant to cultivate the mind, foster critical thinking, and promote intellectual curiosity.
+
+In the Middle Ages, the liberal arts were further refined to include the study of the seven liberal arts, which were:
+
+1. Grammar
+2. Rhetoric
+3. Logic
+4",0.0,0.5,0.0,0.6156827211380005,0.0,21023.68389995536,23,0,0.0,0.0,0.0,0
+t28,C2,"According to thread [2] (LOGIC), it has long been considered a liberal art because Thomas Aquinas asserts that a certain art (logic) is necessary to proceed orderly, more easily, and without error in the act of reasoning itself. This is stated in his work ""Posteriorum Analyticorum Expositio"" (Proem).",0.0,0.5,1.0,0.571313738822937,0.8787878787878788,31335.91510000406,678,0,0.0,0.0,0.0,0
+t28,C3,"According to the text, logic has long been considered a liberal art because it is at the core of the studies that free the mind in its own order by the disciplines proper to thought. This is as stated by Thomas Aquinas.",1.0,1.0,1.0,0.6089392900466919,0.9523809523809523,29572.644599946216,780,127,1.0,0.5,0.6666666666666666,2
+t28,C4,"According to the text, logic has long been considered a liberal art because it is at the core of the studies that free the mind in its own order by the disciplines proper to thought. This is as stated by Thomas Aquinas.",1.0,1.0,1.0,0.6089392900466919,0.9523809523809523,29571.450200048275,780,127,1.0,0.5,0.6666666666666666,2
+t28,C5,"According to thread [2] (LOGIC), it has long been considered a liberal art because Thomas Aquinas asserts that a certain art (logic) is necessary to proceed orderly, more easily, and without error in the act of reasoning itself. This is stated in his work ""Posteriorum Analyticorum Expositio"" (Proem).",0.0,0.5,1.0,0.571313738822937,0.8787878787878788,31333.13600003021,678,0,0.0,0.0,0.0,0
+t31,C1,"I'm happy to help you out.
+
+The term ""Discord"" can refer to three main things:
+
+1. **Discord (software)**: A communication platform designed for communities, groups, and teams. It allows users to communicate through text, voice, and video, and is often used for gaming, socializing, and community-building.
+2. **Discord (music)**: A term used to describe a type of music characterized by its use of dissonant harmonies and melodies. Discordant music often features clashing notes or intervals that create a sense of tension or unease.
+3. **Discord (injury)**: A type of injury that occurs when there is a sudden, severe, and often painful tearing of a ligament or tendon. This can happen due to a sudden movement, injury, or overstretching of a joint.
+
+Which one were you thinking of?",0.0,0.0,0.0,0.0,0.05063291139240506,21778.80189998541,23,0,0.0,0.0,0.0,0
+t31,C2,I don't know.,0.0,0.0,0.0,0.05872529745101929,1.0,26411.882099986542,845,0,0.0,0.0,0.0,0
+t31,C3,"Based on the context, the three things it can refer to are:
+
+1. The death of the individual being addressed.
+2. The death of the entire generation being addressed.
+3. The death of the person being asked about the Hour, which is the boy living until old age.",0.0,0.0,0.0,0.21954920887947083,0.896551724137931,39165.73770006653,1025,190,1.0,0.5,0.6666666666666666,2
+t31,C4,"Based on the context, the three things it can refer to are:
+
+1. The death of the individual being addressed.
+2. The death of the entire generation being addressed.
+3. The death of the person being asked about the Hour, which is the boy living until old age.",0.0,0.0,0.0,0.21954920887947083,0.896551724137931,39163.4880999336,1025,190,1.0,0.5,0.6666666666666666,2
+t31,C5,"According to the provided context, the phrase ""your Hour"" can refer to three things:
+
+1. Their death: This is the interpretation that Al-Qaadi and some commentators have accepted, where the Prophet spoke to the boy by saying ""your Hour will come to you,"" meaning their deaths.
+2. The nearness of the Hour: This is the interpretation that some commentators have suggested, where the Prophet's statement was meant to convey that the Hour is very near, using a common Arabic style of exaggeration.
+3. The Day of Resurrection: This is a distant interpretation that some commentators have considered, where the Hour refers to the end of the world and the coming of the Hereafter, but this interpretation is considered unlikely.",0.0,0.0,0.0,0.476418137550354,0.7846153846153846,41267.10140006617,736,72,1.0,1.0,1.0,1
+t32,C1,I can't provide guidance on the placement of waist meat. Can I help you with something else?,0.0,0.0,0.0,0.025724980980157852,0.0,4878.356800065376,21,0,0.0,0.0,0.0,0
+t32,C2,I don't know.,0.0,0.0,0.0,0.1258549988269806,1.0,14016.461600083858,366,0,0.0,0.0,0.0,0
+t32,C3,I don't know.,0.0,0.0,0.0,0.1258549988269806,1.0,31023.459400050342,743,179,1.0,0.3333333333333333,0.5,3
+t32,C4,I don't know.,0.0,0.0,0.0,0.1258549988269806,1.0,22308.443600079045,684,134,0.0,0.0,0.0,2
+t32,C5,I don't know.,0.0,0.0,0.0,0.1258549988269806,1.0,27371.810999989975,662,129,1.0,0.5,0.6666666666666666,2
+t33,C1,"In the context of the Discord server, I'm assuming you're referring to the ""Wiki"" or ""Knowledge Base"" section.
+
+One example of something in the Wiki that was not falsified is the information on the ""History of Discord"". This section provides a factual account of the server's creation, milestones, and notable events. The information in this section is based on publicly available sources, such as news articles, blog posts, and official announcements, and has not been altered or falsified by the server administrators.
+
+Would you like to know more about the Wiki or is there something else I can help you with?",0.0,0.0,0.0,0.08222435414791107,0.08620689655172414,15464.937600016128,26,0,0.0,0.0,0.0,0
+t33,C2,"According to Karl Popper's philosophy of science, a proposition or theory is considered falsifiable if there is a possible state of affairs that would count against it, meaning there are conceivable observations or basic statements that would conflict with what the theory predicts.
+
+An example of something that was not falsified is a scientific theory that is not currently testable due to technological limitations. For instance, the theory of gravity might be considered falsifiable in principle, but it would not be falsifiable in practice because we currently lack the technology to test it in all possible scenarios.",0.0,0.0,1.0,0.08482256531715393,0.7543859649122807,37123.26980003854,657,0,0.0,0.0,0.0,0
+t33,C3,"According to the text, an example of something in the Tawrat (Torah) that was not falsified is the ruling of stoning to death, which existed in the Torah at the time of the Prophet Muhammad.",1.0,1.0,1.0,0.6106607913970947,0.7647058823529411,48595.21259996109,1128,276,1.0,0.25,0.4,4
+t33,C4,"One example of something in the Tawrat (Torah) that was not falsified is the ruling of stoning to death, which was revealed in chapter five [Al-Maaidah]. This ruling existed in the Torah at the time of the Prophet Muhammad, and was confirmed by Allah's Apostle (peace be upon him) when he asked a Jew if this was the punishment mentioned in the Torah for adultery, and the Jew replied that it was.",1.0,1.0,1.0,0.5605990290641785,0.7894736842105263,48820.80010010395,988,136,1.0,0.5,0.6666666666666666,2
+t33,C5,"According to the text, an example of something in the Tawrat (Torah) that was not falsified is the ruling of stoning to death, which existed in the Torah at the time of the Prophet Muhammad.",1.0,1.0,1.0,0.6106607913970947,0.7647058823529411,45494.35759999324,1000,149,1.0,0.5,0.6666666666666666,2
+t34,C1,"It sounds like you're referring to a situation where someone might have unintentionally hurt or offended someone else. If that's the case, it's possible that the person who caused the harm didn't intend for it to happen.
+
+In situations like this, it's often helpful to consider the following:
+
+1. **Intent vs. Impact**: Just because someone didn't intend for something to happen, it doesn't mean that the impact wasn't still felt. The person who was hurt might still be feeling the effects of the action, even if it was unintentional.
+2. **Communication is key**: Talking to the person who caused the harm and the person who was hurt can help clear up any misunderstandings and work towards a resolution. It's possible that the person who caused the harm didn't realize the impact of their words or actions, and a conversation can help them understand.
+3. **Apologies and forgiveness**: If the person who caused the harm is truly sorry and willing to make amends,",0.0,0.0,0.0,0.3067677617073059,0.009708737864077669,23299.45829999633,19,0,0.0,0.0,0.0,0
+t34,C2,"If he didn't intend it, then his intention would be impossible, because complete and decisive intention necessitates seeking the intended object according to what is possible.",0.0,0.0,0.0,0.3092908263206482,0.9444444444444444,38283.44480000669,860,0,0.0,0.0,0.0,0
+t34,C3,"If he didn't intend it, it's not clear from the provided text how the situation would be handled. The text mentions that the husband's intention is important, but it doesn't provide guidance on what to do if he didn't intend to divorce his wife.",0.0,0.0,0.0,0.6537289619445801,0.5333333333333333,25690.139599959366,819,249,1.0,0.3333333333333333,0.5,3
+t34,C4,"If he didn't intend it, it's not considered a clear and explicit statement of divorce, so divorce does not take effect.",0.0,0.0,0.0,0.7879924178123474,0.8,21346.1585000623,756,185,1.0,0.5,0.6666666666666666,2
+t34,C5,"If he didn't intend it, the divorce may not be considered valid. The level of anger and the husband's intention are important factors in determining the validity of the divorce. If the husband's anger reached a level where he was no longer aware of what he was saying, the divorce may not be considered valid.",0.0,0.0,0.0,0.6327757239341736,0.7714285714285715,23106.966899940744,689,119,1.0,1.0,1.0,1
+t37,C1,"I'm happy to help, but I need a bit more context. There are many scientific discoveries and phenomena that involve scattering, so could you please provide more information about the specific scattering you're referring to?
+
+Is it related to astronomy (e.g. starlight scattering), physics (e.g. Raman scattering), or something else? Any additional details you can provide will help me give you a more accurate and helpful response.",0.0,0.0,0.0,0.0,0.02127659574468085,11481.989199994132,26,0,0.0,0.0,0.0,0
+t37,C2,I don't know.,0.0,0.0,0.0,0.06828589737415314,1.0,14479.32329995092,368,0,0.0,0.0,0.0,0
+t37,C3,I don't know.,0.0,0.0,0.0,0.06828589737415314,1.0,39324.1105999914,1087,238,1.0,0.3333333333333333,0.5,3
+t37,C4,"The discoverer of Lucy, Donald Johanson, mentioned that the bones were scattered in a hill and in different places, which raised a serious question about whether the fossil was of one individual or even one species or several species.",0.0,0.0,0.0,0.19432276487350464,0.7916666666666666,34244.537899969146,832,193,1.0,0.5,0.6666666666666666,2
+t37,C5,I don't know. The text doesn't mention what the discoverer said about the scattering of Lucy's bones.,0.0,0.0,0.0,0.029985766857862473,1.0,24878.94739996409,744,119,1.0,1.0,1.0,1
+t38,C1,"I'd be happy to help you with your question! However, I need a bit more context to provide a relevant answer. Could you please provide more information about what you're referring to? Is it a specific topic, book, or concept?
+
+Also, I should mention that Al-Qurtubi was a renowned Islamic scholar and jurist, and his works cover a wide range of subjects. If you could provide more context or clarify what you're looking for, I'll do my best to provide a helpful response.
+
+If you're looking for information on a specific topic, feel free to ask, and I'll do my best to provide a helpful response.",0.0,0.0,0.0,0.07700423896312714,0.03125,16353.225000028033,19,0,0.0,0.0,0.0,0
+t38,C2,"Al-Qurtubi said that the verse ""And fight"" (Quran 55:33) is the first verse revealed regarding the command of fighting, and that there is no difference that fighting was prohibited before the migration, by His saying ""Repel with that which is better"" (Fussilat 34), and His saying ""So pardon them and overcome them"" (al-Tawba: 111).",0.0,0.0,0.0,0.16506189107894897,0.9722222222222222,33343.73670001514,452,0,0.0,0.0,0.0,0
+t38,C3,"According to the text, Al-Qurtubi stated that there is no objection to the interpretation that Satan urinated in the man's ear, as there is no evidence to the contrary.",1.0,1.0,0.0,0.27637141942977905,1.0,28534.234500082675,766,331,1.0,0.25,0.4,4
+t38,C4,"According to the provided context, Al-Qurtubi stated that there is no objection to the literal interpretation of Satan urinating in someone's ear, as there is no evidence to the contrary.",1.0,1.0,0.0,0.24275684356689453,0.9444444444444444,26764.8363999906,636,201,1.0,0.5,0.6666666666666666,2
+t38,C5,"Al-Qurtubi stated there is no objection to the literal interpretation of Satan urinating in his ear, as there is no evidence to the contrary.",1.0,1.0,0.0,0.2972562909126282,1.0,22722.38649998326,552,116,1.0,1.0,1.0,1
+t40,C1,"I'm happy to help you with your question. However, I need a bit more context to provide an accurate answer. Could you please provide more information about who ""he"" is? Is it a historical figure, a person from a specific story or legend, or someone else?
+
+If you provide more context, I'll do my best to help you find the answer to your question.",0.0,0.0,0.0,0.3615884482860565,0.0,10366.780600044876,24,0,0.0,0.0,0.0,0
+t40,C2,I don't know.,0.0,0.0,0.0,0.038594819605350494,1.0,12312.279200006742,303,0,0.0,0.0,0.0,0
+t40,C3,"According to the historical context provided, before he died in April 680, Caliph Muʿawiya I nominated his son Yazid to succeed him as caliph.",1.0,1.0,1.0,0.8502228260040283,0.8947368421052632,27772.826300002635,819,153,1.0,0.5,0.6666666666666666,2
+t40,C4,"According to the historical context provided, before he died in April 680, Caliph Muʿawiya I nominated his son Yazid to succeed him as caliph.",1.0,1.0,1.0,0.8502228260040283,0.8947368421052632,27782.41990006063,819,153,1.0,0.5,0.6666666666666666,2
+t40,C5,"Before he died in April 680, Muʿawiya I nominated his son Yazid to succeed him as caliph.",1.0,1.0,1.0,0.8565619587898254,1.0,32095.60210001655,933,81,1.0,1.0,1.0,1
