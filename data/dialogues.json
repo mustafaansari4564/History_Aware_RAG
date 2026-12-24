@@ -1,0 +1,1944 @@
+[
+ {
+  "id": "d4",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What are the Christians' problems with cleanliness?",
+    "answer": "we Christians, through sloth, go about filthy and stinking; our people, through neglect, suffer many infirmities.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Why does Allah create the disbelievers when He knows they will go to Hell?",
+    "answer": "Allah's rahmah (mercy) is not separated from His hikmah (wisdom) and justice, so not showing mercy to a person who does not deserve mercy is perfection because mercy is placed according to wisdom and justice. His prior knowledge does not force the person into the act, and the disbeliever chooses disbelief through the will and ability found within himself.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In A Connected History of Eastern Christianity, what is the aim of historical research regarding fixed entities like Orthodoxy or Catholicism?",
+    "answer": "Historians aim not to capture identities and define borders between fixed entities like Orthodoxy or Catholicism, but to bring to light the dynamics of interaction by reconnecting different areas that were in contact in the 17th century.",
+    "ts": 120
+   }
+  ],
+  "query": "How many hadith does Sahih al-Bukhari contain and in how many books?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [],
+  "gold_keywords": [
+   "7563",
+   "98 books"
+  ],
+  "_thread": "Introduction to Sahih Al-Bukhari",
+  "_reviewed": true
+ },
+ {
+  "id": "d5",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the moral argument for belief in God proposed by Kant?",
+    "answer": "Kant argues that the theoretical arguments for God's existence failed, so he offers a 'postulate of practical reason' claiming a rational, moral being must will the highest good, a world where people are both morally good and happy, and that this end can only be pursued by moral action, requiring belief that moral deeds can bring about such a world. He equates this requirement with belief in God, a being responsible for the natural order and ensuring virtue leads to happiness.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Is the story of Prometheus' punishment based on the biological fact of liver regeneration?",
+    "answer": "No. The Prometheus myth is attested from around 700 BCE, but the earliest description of a human liver in Greek medical literature comes from around 300 BCE, and Herophilus of Chalcedon was entirely unaware of liver regeneration.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In the Computer Science list, who is the author of Python Crash Course?",
+    "answer": "Python Crash Course is by Eric Matthes.",
+    "ts": 120
+   }
+  ],
+  "query": "What about the existence of human conscience as evidence for God?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "human conscience",
+   "indubitable evidence",
+   "God's presence"
+  ],
+  "_thread": "Kant (1788 [1956])- Moral Argument",
+  "_reviewed": true
+ },
+ {
+  "id": "d6",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "When is the Ramayana said to have taken place according to the text?",
+    "answer": "The text says the Ramayana likely occurred between 500-1000 BCE.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "According to Prof. Johnson, which factor explains why cities with more Jews grew faster in Europe?",
+    "answer": "Prof. Johnson argues that the willingness or ability of a city to accommodate religious minorities helped those cities grow faster after 1600, contributing to higher urbanization and incomes during the Little Divergence.",
+    "ts": 60
+   }
+  ],
+  "query": "What about the role of Huguenots in Prussian development?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "Huguenots",
+   "Prussian development"
+  ],
+  "_thread": "Cities with more Jews grew faster in Europe (Prof. Johnson)",
+  "_reviewed": true
+ },
+ {
+  "id": "d7",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the ruling on a Muslim who steals from a dhimmi according to the well-known position of scholars like Imam Ash-Shafiʿi and Ibn Qudamah?",
+    "answer": "A Muslim who steals from a dhimmi is to have his hand cut off, which is the well-known position of many scholars including Imam Ash-Shafiʿi and Ibn Qudamah.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What does the text say about Uzbek as a Qarluq Turkic language?",
+    "answer": "Uzbek is a Turkic language spoken mainly in Uzbekistan by about 30 million people.",
+    "ts": 60
+   }
+  ],
+  "query": "What about if a dhimmi steals from a Muslim or another dhimmi?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "nisab",
+   "al-Shafiʿi and Ibn Qudamah",
+   "cut off"
+  ],
+  "_thread": "Rulings On Stealing From The Disbelievers From The Madhhabs And Other Scholars",
+  "_reviewed": true
+ },
+ {
+  "id": "d8",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "Did Ibn Taymiyyah call Ibn ʿUmar an innovator for his practice of seeking out the Prophet's stopping places?",
+    "answer": "The text does not state that Ibn Taymiyyah called Ibn ʿUmar an innovator; it describes Ibn ʿUmar's severe care in following the Prophet and notes that the majority of scholars did not regard his practice as a Sunnah, citing ʿUmar ibn al-Khaṭṭāb's view that specifying such places for prayer is from the innovations of the People of the Book.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "When is the Ramayana said to have taken place according to the text?",
+    "answer": "The text says the Ramayana likely occurred between 500-1000 BCE.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What does the text say about Uzbek as a Qarluq Turkic language?",
+    "answer": "Uzbek is a Turkic language spoken mainly in Uzbekistan by about 30 million people.",
+    "ts": 120
+   }
+  ],
+  "query": "What was the majority's evidence against considering it a Sunnah?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "major Ṣaḥābah",
+   "did not do it",
+   "Abū Bakr"
+  ],
+  "_thread": "Did Ibn Taymiyyah Call Ibn Umar An Innovator",
+  "_reviewed": true
+ },
+ {
+  "id": "d9",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "How does dynamic time create a contradiction between divine omniscience and immutability?",
+    "answer": "Under dynamic time, truths about the present constantly update, so an omniscient being must continuously update its knowledge, but a perfectly immutable being cannot undergo any change in its internal state, making it impossible to possess both strict omniscience and strict immutability simultaneously.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "According to Muhammad Baqir al-Majlisi in Mir’at-ul-`Uqul, what did al-Kulayni and Shaykh al-Mufid believe about the distortion (Tahrif) of the Quran in Shia belief?",
+    "answer": "Muhammad Baqir al-Majlisi writes that al-Kulayni, Shaykh al-Mufid and a group of scholars believed that the complete Qur’an is with the Imams (as) and that what we have in our Book today is only a part of it.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "How many hadith does Sahih al-Bukhari contain and in how many books?",
+    "answer": "Sahih al-Bukhari contains roughly 7563 hadīth (with repetitions) in 98 books.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "Is the story of Prometheus' punishment based on the biological fact of liver regeneration?",
+    "answer": "No. The Prometheus myth is attested from around 700 BCE, but the earliest description of a human liver in Greek medical literature comes from around 300 BCE, and Herophilus of Chalcedon was entirely unaware of liver regeneration.",
+    "ts": 180
+   }
+  ],
+  "query": "How does the proposed escape from this contradiction fare?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "B‑theory of time",
+   "static block",
+   "genuinely react"
+  ],
+  "_thread": "Dynamic time and omniscience",
+  "_reviewed": true
+ },
+ {
+  "id": "d11",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the text say about Uzbek as a Qarluq Turkic language?",
+    "answer": "Uzbek is a Turkic language spoken mainly in Uzbekistan by about 30 million people.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "When is the Ramayana said to have taken place according to the text?",
+    "answer": "The text says the Ramayana likely occurred between 500-1000 BCE.",
+    "ts": 60
+   }
+  ],
+  "query": "What time range is mentioned for it?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "500-1000 BCE"
+  ],
+  "_thread": "Ramayana was Fake",
+  "_reviewed": true
+ },
+ {
+  "id": "d12",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the moral argument for belief in God proposed by Kant?",
+    "answer": "Kant argues that the theoretical arguments for God's existence failed, so he offers a 'postulate of practical reason' claiming a rational, moral being must will the highest good, a world where people are both morally good and happy, and that this end can only be pursued by moral action, requiring belief that moral deeds can bring about such a world. He equates this requirement with belief in God, a being responsible for the natural order and ensuring virtue leads to happiness.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What bizarre births in Hinduism are described?",
+    "answer": "The text describes Sita as born from the Earth, Hanuman as born from Shiva's Semen, and Yuvanaśva's child as emerging by tearing through the king's right flank.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What is the purpose of TwelverShia.net?",
+    "answer": "The TwelverShia.net team's goal is to provide the authentic alternative to the Islamic history that is propagated online through various Shia websites.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "What did Jewish belief say about the pre-existence of the Messiah before his birth?",
+    "answer": "Jewish belief held that the Messiah was pre-existing in the mind of God, as Emil Schurer noted. However, Charles Gore contended that Judaism never knew of a particular pre-existence of the Messiah prior to his human birth.",
+    "ts": 180
+   }
+  ],
+  "query": "What does that team aim to offer instead of the histories they spread online?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "authentic alternative",
+   "Islamic history",
+   "various Shia websites"
+  ],
+  "_thread": "Shia Cooking Sites",
+  "_reviewed": true
+ },
+ {
+  "id": "d13",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What should a mourning widow do according to the 4 Madhhabs?",
+    "answer": "A woman in mourning due to her husband’s death must wait for four months and ten days and observe ihdad (mourning), meaning she must avoid adornment in clothing and similar things until she completes the waiting period.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "In Genesis 1.26-Genesis 3.24 Anthropomorphism, what did Philo argue that image must refer to rather than man's physical body?",
+    "answer": "Philo was the first to develop fully the notion that image and likeness could not refer to man's physical body because God does not have a human form, nor is the human form godlike. Rather, image must refer to man's mental and spiritual capacity.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "According to Muhammad Baqir al-Majlisi in Mir’at-ul-`Uqul, what did al-Kulayni and Shaykh al-Mufid believe about the distortion (Tahrif) of the Quran in Shia belief?",
+    "answer": "Muhammad Baqir al-Majlisi writes that al-Kulayni, Shaykh al-Mufid and a group of scholars believed that the complete Qur’an is with the Imams (as) and that what we have in our Book today is only a part of it.",
+    "ts": 120
+   }
+  ],
+  "query": "What about the waiting period?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "four months and ten days",
+   "observe ihdad"
+  ],
+  "_thread": "What Should A Mourning Widow Do According To The 4 Madhhabs",
+  "_reviewed": true
+ },
+ {
+  "id": "d16",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the dictionary entry for the Arabic word 'كتب' mean?",
+    "answer": "'كتب' has the meanings 'He wrote it', 'He wrote what he had heard', 'He was a writer, or scribe, and a learned man', and 'He drew together'.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What is the final ḥukm on Ḥajjāj ibn Arṭāʾah?",
+    "answer": "He is Ṣadūq (Truthful in himself and a great early Jurist/Ḥāfiẓ), yet Kathīr al-Tadlīs wa al-Irsāl (Fourth/Severe Rank Mudallis) and Kathīr al-Khaṭaʾ / Muḍṭarib (with added/altered wordings and errors); his ʿanʿanah is rejected outright, and his explicit taṣrīḥ bi-l-samāʿ (ḥaddathanā / samiʿtu) is not accepted as independent ḥujjah unless corroborated (mutābaʿah).",
+    "ts": 60
+   }
+  ],
+  "query": "What does it mean when someone wrote what he had heard?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "He wrote what he had heard",
+   "or learned from him"
+  ],
+  "_thread": "#《📚》dictionary",
+  "_reviewed": true
+ },
+ {
+  "id": "d18",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What bizarre births in Hinduism are described?",
+    "answer": "The text describes Sita as born from the Earth, Hanuman as born from Shiva's Semen, and Yuvanaśva's child as emerging by tearing through the king's right flank.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What is Sunan Ibn Majah and how many hadith does it comprise?",
+    "answer": "Sunan Ibn Mājah is the sixth of the six canonical ḥadīth collections (Kutub al-Sittah) recognized in Sunni Islam, compiled by Imām Abū ʿAbd Allāh Muḥammad ibn Yazīd Ibn Mājah al-Qazwīnī. It comprises approximately 4,341 hadīth (including repetitions), organized into 37 books and numerous chapters under topical rubrics.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What larger work is Kitab As-Sunnah By Imam Ismail al Kirmani derived from?",
+    "answer": "It is not an independent book on its own, rather it was derived from a larger work by the author named Al-Masail.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "What was the mistake of the Mushabbihah?",
+    "answer": "The Mushabbihah affirmed Allah’s attributes but went wrong by adding the special qualities of creation to Allah, claiming that Allah’s attributes resemble the attributes of created beings.",
+    "ts": 180
+   }
+  ],
+  "query": "What did Ibn Taymiyyah say about it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   3
+  ],
+  "gold_keywords": [
+   "Ibn Taymiyyah",
+   "special qualities of creation"
+  ],
+  "_thread": "Discussing Tashbih & The Mushabbiha",
+  "_reviewed": true
+ },
+ {
+  "id": "d21",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "Why does the text argue that Jeremiah 31:15 is not about Jesus?",
+    "answer": "The context in Jeremiah 31 makes it clear that it is referring to the Babylonian exile, and that the children were alive. Jeremiah 31:16-17 says 'They will return from the land of the enemy' and 'Your children will return to their own land,' so the children will not die.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "Why does Allah create the disbelievers when He knows they will go to Hell?",
+    "answer": "Allah's rahmah (mercy) is not separated from His hikmah (wisdom) and justice, so not showing mercy to a person who does not deserve mercy is perfection because mercy is placed according to wisdom and justice. His prior knowledge does not force the person into the act, and the disbeliever chooses disbelief through the will and ability found within himself.",
+    "ts": 60
+   }
+  ],
+  "query": "What do historians say about whether that actually happened?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "no academic historian believes",
+   "myth or legend"
+  ],
+  "_thread": "Jeremiah 31:15 is NOT about Jesus",
+  "_reviewed": true
+ },
+ {
+  "id": "d22",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "According to Prof. Johnson, which factor explains why cities with more Jews grew faster in Europe?",
+    "answer": "Prof. Johnson argues that the willingness or ability of a city to accommodate religious minorities helped those cities grow faster after 1600, contributing to higher urbanization and incomes during the Little Divergence.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "According to Muhammad Baqir al-Majlisi in Mir’at-ul-`Uqul, what did al-Kulayni and Shaykh al-Mufid believe about the distortion (Tahrif) of the Quran in Shia belief?",
+    "answer": "Muhammad Baqir al-Majlisi writes that al-Kulayni, Shaykh al-Mufid and a group of scholars believed that the complete Qur’an is with the Imams (as) and that what we have in our Book today is only a part of it.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "How did Ibn Taymiyyah refute Ibn Muttahar al-Hilli's claim that verse 19:96 proves Ali's Imamah?",
+    "answer": "Ibn Taymiyyah refuted Ibn Muttahar al-Hilli with Dalil al-ilzam, arguing the verse is general in nature and certainly includes Ali, but according to Rafidi belief most Sahabah and Tabi'in hated, cursed and fought Ali. Thus Ali received little to no affection from the people according to their own beliefs, debunking the misuse of the verse.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "Was Imam Ibn Battah weak in hadith?",
+    "answer": "No, the text says the Jahmiyyah accuse Imam Ibn Battah, who was one of the Imāms of Sunnah, of being weak in hadīth, and Ibn Jawzī has refuted this accusation.",
+    "ts": 180
+   }
+  ],
+  "query": "What is that Dalil al-ilzam he used?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "Dalil al-ilzam",
+   "binding evidence",
+   "using the beliefs of his opponent against his opponent"
+  ],
+  "_thread": "Ibn Taymiyyah On Ali",
+  "_reviewed": true
+ },
+ {
+  "id": "d23",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What is Sunan Ibn Majah and how many hadith does it comprise?",
+    "answer": "Sunan Ibn Mājah is the sixth of the six canonical ḥadīth collections (Kutub al-Sittah) recognized in Sunni Islam, compiled by Imām Abū ʿAbd Allāh Muḥammad ibn Yazīd Ibn Mājah al-Qazwīnī. It comprises approximately 4,341 hadīth (including repetitions), organized into 37 books and numerous chapters under topical rubrics.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Where did the Black Stone come from and what is its status in the Kaaba?",
+    "answer": "The Black Stone came from Jannah by the hand of Jibril and became the most honoured part of the Kaaba.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In Genesis 1.26-Genesis 3.24 Anthropomorphism, what did Philo argue that image must refer to rather than man's physical body?",
+    "answer": "Philo was the first to develop fully the notion that image and likeness could not refer to man's physical body because God does not have a human form, nor is the human form godlike. Rather, image must refer to man's mental and spiritual capacity.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "In Tahara in Hanabilah Madhab, what are the nullifiers of wudu?",
+    "answer": "The nullifiers of wudu include: Anything that exits the two pathways; any impurity that comes out of the body in large quantities; absence of intellect by sleep; touching a woman with desire; touching the penis or anus with the hand; Eating camel meat; doing ghusl of a dead body; Leaving Islam.",
+    "ts": 180
+   }
+  ],
+  "query": "What did Ibn Abbas narrate that the Prophet said about it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "descended from Paradise"
+  ],
+  "_thread": "The Black Stone",
+  "_reviewed": true
+ },
+ {
+  "id": "d24",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "Why does Allah create the disbelievers when He knows they will go to Hell?",
+    "answer": "Allah's rahmah (mercy) is not separated from His hikmah (wisdom) and justice, so not showing mercy to a person who does not deserve mercy is perfection because mercy is placed according to wisdom and justice. His prior knowledge does not force the person into the act, and the disbeliever chooses disbelief through the will and ability found within himself.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What should a mourning widow do according to the 4 Madhhabs?",
+    "answer": "A woman in mourning due to her husband’s death must wait for four months and ten days and observe ihdad (mourning), meaning she must avoid adornment in clothing and similar things until she completes the waiting period.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What is Sunan Ibn Majah and how many hadith does it comprise?",
+    "answer": "Sunan Ibn Mājah is the sixth of the six canonical ḥadīth collections (Kutub al-Sittah) recognized in Sunni Islam, compiled by Imām Abū ʿAbd Allāh Muḥammad ibn Yazīd Ibn Mājah al-Qazwīnī. It comprises approximately 4,341 hadīth (including repetitions), organized into 37 books and numerous chapters under topical rubrics.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "How does dynamic time create a contradiction between divine omniscience and immutability?",
+    "answer": "Under dynamic time, truths about the present constantly update, so an omniscient being must continuously update its knowledge, but a perfectly immutable being cannot undergo any change in its internal state, making it impossible to possess both strict omniscience and strict immutability simultaneously.",
+    "ts": 180
+   }
+  ],
+  "query": "How many of its narrations are unique to it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "around 1,560",
+   "unique to this collection"
+  ],
+  "_thread": "Introduction To Sunan Ibn Majah",
+  "_reviewed": true
+ },
+ {
+  "id": "d26",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What bizarre births in Hinduism are described?",
+    "answer": "The text describes Sita as born from the Earth, Hanuman as born from Shiva's Semen, and Yuvanaśva's child as emerging by tearing through the king's right flank.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In the hadiths, what did the Prophet ﷺ say about being the trustee of the One in Heaven?",
+    "answer": "The Prophet ﷺ said: \"Do you not trust me, when I am the trustee of the One in Heaven? News from Heaven comes to me morning and evening.\"",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "What is the purpose of TwelverShia.net?",
+    "answer": "The TwelverShia.net team's goal is to provide the authentic alternative to the Islamic history that is propagated online through various Shia websites.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "What happened to 'Palestine' during the 750 years between the 11th century and the 19th century?",
+    "answer": "Many Arab & Muslim scholars called the place Palestine continually over this period because of the longstanding Islamic literary practice to copy, collate and analyze the earliest texts of the tradition. Long after Palestine fell from administrative use, scholars continued to cite earlier sources, so Palestine continued to appear in texts for centuries.",
+    "ts": 180
+   }
+  ],
+  "query": "Why did people from Ramla also call it that?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   3
+  ],
+  "gold_keywords": [
+   "political capital of the District of Palestine",
+   "economic hub",
+   "the Ramla of Palestine"
+  ],
+  "_thread": "What happened to 'Palestine' during the 750 years between 11th century and 19th century?",
+  "_reviewed": true
+ },
+ {
+  "id": "d28",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "According to the tafseer quoted in connection with Bukhari 4697, who knows what Allaah wants to create in the wombs before the foetus is fully formed, and who knows once He decrees it male or female?",
+    "answer": "Allaah Alone has knowledge of that so long as it has not yet been fully formed. But once He decrees that it should be male or female, the angels who are appointed in charge of it know that, and whoever else He wills among His creation.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In the hadiths, what did the Prophet ﷺ say about being the trustee of the One in Heaven?",
+    "answer": "The Prophet ﷺ said: \"Do you not trust me, when I am the trustee of the One in Heaven? News from Heaven comes to me morning and evening.\"",
+    "ts": 60
+   }
+  ],
+  "query": "When does it become male or female?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "week 7 and week 12"
+  ],
+  "_thread": "Bukhari 4697",
+  "_reviewed": true
+ },
+ {
+  "id": "d29",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What should a mourning widow do according to the 4 Madhhabs?",
+    "answer": "A woman in mourning due to her husband’s death must wait for four months and ten days and observe ihdad (mourning), meaning she must avoid adornment in clothing and similar things until she completes the waiting period.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Why does Allah create the disbelievers when He knows they will go to Hell?",
+    "answer": "Allah's rahmah (mercy) is not separated from His hikmah (wisdom) and justice, so not showing mercy to a person who does not deserve mercy is perfection because mercy is placed according to wisdom and justice. His prior knowledge does not force the person into the act, and the disbeliever chooses disbelief through the will and ability found within himself.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What was the mistake of the Mushabbihah?",
+    "answer": "The Mushabbihah affirmed Allah’s attributes but went wrong by adding the special qualities of creation to Allah, claiming that Allah’s attributes resemble the attributes of created beings.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "In the hadiths, what did the Prophet ﷺ say about being the trustee of the One in Heaven?",
+    "answer": "The Prophet ﷺ said: \"Do you not trust me, when I am the trustee of the One in Heaven? News from Heaven comes to me morning and evening.\"",
+    "ts": 180
+   }
+  ],
+  "query": "Does that prior knowledge force them into it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "does not force the person into the act",
+   "prior knowledge"
+  ],
+  "_thread": "Why Does Allah Create The Disbelievers When He Knows They Will Go To Hell",
+  "_reviewed": true
+ },
+ {
+  "id": "d31",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What are the Christians' problems with cleanliness?",
+    "answer": "we Christians, through sloth, go about filthy and stinking; our people, through neglect, suffer many infirmities.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "Why didn't the Carthaginians try to assist Hannibal Barca during the Second Punic War?",
+    "answer": "Factional politics were at play, and Hannibal entered the Second Punic War with only lukewarm support from the Senate. The Senate, composed mainly of wealthy citizens interested in maintaining the status quo, denied responsibility for any treaties made between the Romans and Barcid generals.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "Was Imam Ibn Battah weak in hadith?",
+    "answer": "No, the text says the Jahmiyyah accuse Imam Ibn Battah, who was one of the Imāms of Sunnah, of being weak in hadīth, and Ibn Jawzī has refuted this accusation.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "Did Ibn Taymiyyah call Ibn ʿUmar an innovator for his practice of seeking out the Prophet's stopping places?",
+    "answer": "The text does not state that Ibn Taymiyyah called Ibn ʿUmar an innovator; it describes Ibn ʿUmar's severe care in following the Prophet and notes that the majority of scholars did not regard his practice as a Sunnah, citing ʿUmar ibn al-Khaṭṭāb's view that specifying such places for prayer is from the innovations of the People of the Book.",
+    "ts": 180
+   }
+  ],
+  "query": "According to Muhammad Baqir al-Majlisi in Mir’at-ul-`Uqul, what did al-Kulayni and Shaykh al-Mufid believe about the distortion (Tahrif) of the Quran in Shia belief?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [],
+  "gold_keywords": [
+   "al-Kulayni, Shaykh al-Mufid",
+   "complete Qur’an is with the Imams"
+  ],
+  "_thread": "Distortion Of Quran Tahreef Shia",
+  "_reviewed": true
+ },
+ {
+  "id": "d32",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "In Genesis 1.26-Genesis 3.24 Anthropomorphism, what did Philo argue that image must refer to rather than man's physical body?",
+    "answer": "Philo was the first to develop fully the notion that image and likeness could not refer to man's physical body because God does not have a human form, nor is the human form godlike. Rather, image must refer to man's mental and spiritual capacity.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "When is the Ramayana said to have taken place according to the text?",
+    "answer": "The text says the Ramayana likely occurred between 500-1000 BCE.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What did Jewish belief say about the pre-existence of the Messiah before his birth?",
+    "answer": "Jewish belief held that the Messiah was pre-existing in the mind of God, as Emil Schurer noted. However, Charles Gore contended that Judaism never knew of a particular pre-existence of the Messiah prior to his human birth.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "According to the tafseer quoted in connection with Bukhari 4697, who knows what Allaah wants to create in the wombs before the foetus is fully formed, and who knows once He decrees it male or female?",
+    "answer": "Allaah Alone has knowledge of that so long as it has not yet been fully formed. But once He decrees that it should be male or female, the angels who are appointed in charge of it know that, and whoever else He wills among His creation.",
+    "ts": 180
+   }
+  ],
+  "query": "Who continued that view, and what did he say it was reflected in?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "Augustine",
+   "memory, understanding, free will"
+  ],
+  "_thread": "Genesis 1.26-Genesis 3.24 Anthropomorphism (Prof. McDowell)",
+  "_reviewed": true
+ },
+ {
+  "id": "d34",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "In the discussion of History in Vedas, which three things became the main basis in the intellectual exercise that Dayananda had to undertake to prove his own chosen meaning from the Vedas?",
+    "answer": "The three things were: Change in the deities of the mantras; Interpretation of words according to self-determined meaning; and Imagining figures of speech in the mantras.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "According to Prof. Johnson, which factor explains why cities with more Jews grew faster in Europe?",
+    "answer": "Prof. Johnson argues that the willingness or ability of a city to accommodate religious minorities helped those cities grow faster after 1600, contributing to higher urbanization and incomes during the Little Divergence.",
+    "ts": 60
+   }
+  ],
+  "query": "Who made that claim?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "Arya Samaji scholar",
+   "Prashasyamitra Shastri"
+  ],
+  "_thread": "HISTORY IN VEDAS",
+  "_reviewed": true
+ },
+ {
+  "id": "d36",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the final ḥukm on Ḥajjāj ibn Arṭāʾah?",
+    "answer": "He is Ṣadūq (Truthful in himself and a great early Jurist/Ḥāfiẓ), yet Kathīr al-Tadlīs wa al-Irsāl (Fourth/Severe Rank Mudallis) and Kathīr al-Khaṭaʾ / Muḍṭarib (with added/altered wordings and errors); his ʿanʿanah is rejected outright, and his explicit taṣrīḥ bi-l-samāʿ (ḥaddathanā / samiʿtu) is not accepted as independent ḥujjah unless corroborated (mutābaʿah).",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "In A Connected History of Eastern Christianity, what is the aim of historical research regarding fixed entities like Orthodoxy or Catholicism?",
+    "answer": "Historians aim not to capture identities and define borders between fixed entities like Orthodoxy or Catholicism, but to bring to light the dynamics of interaction by reconnecting different areas that were in contact in the 17th century.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "What happened to 'Palestine' during the 750 years between the 11th century and the 19th century?",
+    "answer": "Many Arab & Muslim scholars called the place Palestine continually over this period because of the longstanding Islamic literary practice to copy, collate and analyze the earliest texts of the tradition. Long after Palestine fell from administrative use, scholars continued to cite earlier sources, so Palestine continued to appear in texts for centuries.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "What are the Christians' problems with cleanliness?",
+    "answer": "we Christians, through sloth, go about filthy and stinking; our people, through neglect, suffer many infirmities.",
+    "ts": 180
+   }
+  ],
+  "query": "How did al-Bukhārī and Muslim cite him in their books?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "al-Adab al-Mufrad",
+   "taʿlīq mutābaʿah",
+   "maqrūn"
+  ],
+  "_thread": "Final Ḥukm on Ḥajjāj ibn Arṭāʾah",
+  "_reviewed": true
+ },
+ {
+  "id": "d37",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What was the mistake of the Mushabbihah?",
+    "answer": "The Mushabbihah affirmed Allah’s attributes but went wrong by adding the special qualities of creation to Allah, claiming that Allah’s attributes resemble the attributes of created beings.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Is the story of Prometheus' punishment based on the biological fact of liver regeneration?",
+    "answer": "No. The Prometheus myth is attested from around 700 BCE, but the earliest description of a human liver in Greek medical literature comes from around 300 BCE, and Herophilus of Chalcedon was entirely unaware of liver regeneration.",
+    "ts": 60
+   }
+  ],
+  "query": "Is there any sign of awareness of it in ancient Greek medical texts?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "slightest sign of any awareness",
+   "ancient Greek medical texts"
+  ],
+  "_thread": "Is the story of Prometheus' punishment based on the biological fact of liver regeneration?",
+  "_reviewed": true
+ },
+ {
+  "id": "d38",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "In Tahara in Hanabilah Madhab, what are the nullifiers of wudu?",
+    "answer": "The nullifiers of wudu include: Anything that exits the two pathways; any impurity that comes out of the body in large quantities; absence of intellect by sleep; touching a woman with desire; touching the penis or anus with the hand; Eating camel meat; doing ghusl of a dead body; Leaving Islam.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "How did Ibn Taymiyyah approach Hadith methodology in Ilm Al Hadith?",
+    "answer": "Ibn Taymiyyah approached Hadith methodology not merely as a set of formalistic, mechanical rules for evaluating chains of transmission, but as an integrated epistemological science rooted in critical realism and inductive certainty (al-istiqra’ al-mufid li-l-yaqin). He rejected the abstract dichotomies separating Mutawatir, yielding absolute knowledge, and Ahad, yielding only conjecture, anchoring prophetic epistemology instead in the reality of human communication and contextual indicators (al-qara’in al-haffah bi-l-khabar).",
+    "ts": 60
+   }
+  ],
+  "query": "What analogy did he use to illustrate that?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "satiety",
+   "piety and accuracy",
+   "circumstantial indicators"
+  ],
+  "_thread": "Ibn Taymiyyah and Ilm Al Hadith",
+  "_reviewed": true
+ },
+ {
+  "id": "d40",
+  "split": "dev",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What does the dictionary entry for the Arabic word 'كتب' mean?",
+    "answer": "'كتب' has the meanings 'He wrote it', 'He wrote what he had heard', 'He was a writer, or scribe, and a learned man', and 'He drew together'.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "When is the Ramayana said to have taken place according to the text?",
+    "answer": "The text says the Ramayana likely occurred between 500-1000 BCE.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In Tahara in Hanabilah Madhab, what are the nullifiers of wudu?",
+    "answer": "The nullifiers of wudu include: Anything that exits the two pathways; any impurity that comes out of the body in large quantities; absence of intellect by sleep; touching a woman with desire; touching the penis or anus with the hand; Eating camel meat; doing ghusl of a dead body; Leaving Islam.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "Did Ibn Taymiyyah call Ibn ʿUmar an innovator for his practice of seeking out the Prophet's stopping places?",
+    "answer": "The text does not state that Ibn Taymiyyah called Ibn ʿUmar an innovator; it describes Ibn ʿUmar's severe care in following the Prophet and notes that the majority of scholars did not regard his practice as a Sunnah, citing ʿUmar ibn al-Khaṭṭāb's view that specifying such places for prayer is from the innovations of the People of the Book.",
+    "ts": 180
+   }
+  ],
+  "query": "Does it include eating camel meat, and what about its milk?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "Eating camel meat",
+   "camel milk",
+   "soup or fat"
+  ],
+  "_thread": "Tahara in Hanabilah Madhab",
+  "_reviewed": true
+ },
+ {
+  "id": "t1",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What is the final ḥukm on ʿAbd al-Raḥmān ibn Ziyād al-Ifrīqī?",
+    "answer": "He is Ṣadūq Ṣāliḥ fī Nafsihi, Ḍaʿīf fī Ḥifẓihi — truthful and righteous in piety and judiciary, weak in hadith memory, and not used as proof when solitary.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What defined the political and social structure of pre-Islamic Arabia (Jāhiliyyah)?",
+    "answer": "Pre-Islamic Arabia (Jāhiliyyah) was a society organized around tribes (qabilah) with no centralized state, where loyalty and justice were based on kinship solidarity (asabiyyah) and blood feuds, and the Kaaba functioned as a religious center, pilgrimage site, and neutral trade zone.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "Does anger prevent divorce from taking effect, and does a husband saying “I will divorce you” count as a divorce?",
+    "answer": "Anger does not prevent the occurrence of divorce, and the divorce issued by an angry person is valid unless his anger reaches a level where he is no longer aware of what he is saying. Saying “I will divorce you” using the future tense is not considered a clear and explicit statement of divorce, so divorce does not take effect unless he intended to issue a divorce by it.",
+    "ts": 120
+   }
+  ],
+  "query": "What about that religious pluralism?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "Religious pluralism",
+   "strict monotheism"
+  ],
+  "_thread": "Pre-Islamic Arabia (Jāhiliyyah)",
+  "_reviewed": true
+ },
+ {
+  "id": "t2",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What defined the political and social structure of pre-Islamic Arabia (Jāhiliyyah)?",
+    "answer": "Pre-Islamic Arabia (Jāhiliyyah) was a society organized around tribes (qabilah) with no centralized state, where loyalty and justice were based on kinship solidarity (asabiyyah) and blood feuds, and the Kaaba functioned as a religious center, pilgrimage site, and neutral trade zone.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What were the laws against astrologers and magicians before the fourth century according to the text?",
+    "answer": "Laws prohibiting and limiting harmful magic predate Christian times, and emperors like Vespasian and Domitian expelled philosophers in the context of bans on magic and astrology, though blanket bans were rarely enforced and edicts were temporary and regionally limited.",
+    "ts": 60
+   }
+  ],
+  "query": "What about their enforcement?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "blanket bans were rarely enforced",
+   "temporary and regionally limited"
+  ],
+  "_thread": "The Great Persecution, the Emperor Julian, Christian Reactions (Prof. Rohmann)",
+  "_reviewed": true
+ },
+ {
+  "id": "t3",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "How did Mirza Ghulam Ahmad of Qadian die?",
+    "answer": "Mirza Ghulam Ahmad died of Cholera.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "Does anger prevent divorce from taking effect, and does a husband saying “I will divorce you” count as a divorce?",
+    "answer": "Anger does not prevent the occurrence of divorce, and the divorce issued by an angry person is valid unless his anger reaches a level where he is no longer aware of what he is saying. Saying “I will divorce you” using the future tense is not considered a clear and explicit statement of divorce, so divorce does not take effect unless he intended to issue a divorce by it.",
+    "ts": 60
+   }
+  ],
+  "query": "What symptoms did he have before that?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "looseness of bowels",
+   "vomiting"
+  ],
+  "_thread": "Death of the Swine, End of his Clownery",
+  "_reviewed": true
+ },
+ {
+  "id": "t6",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does Ibn al Qayyim say about Allah's wisdom and the reality of good and evil — are goodness and evil real qualities of actions that human reason can recognise independently of revelation?",
+    "answer": "Goodness and evil are real qualities of actions themselves, not qualities that arise solely because an action has been commanded or prohibited. Allah has placed within human reason and the fitrah the ability to recognise these distinctions, so sound reason can distinguish justice from oppression, truthfulness from lying, and righteousness from wrongdoing.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In Bukhari 3310, 3311, what did Abu Lubabah tell Ibn Omar the Prophet said about killing snakes?",
+    "answer": "Abu Lubabah told him that the Prophet said: Do not kill the snake, for every tailless snake with two white spots causes miscarriage and blindness, so kill it.",
+    "ts": 60
+   }
+  ],
+  "query": "What were the Mu'tazilah correct and mistaken about regarding it?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "real qualities of actions",
+   "deserving of punishment"
+  ],
+  "_thread": "Ibn al Qayyim On Allah’s Wisdom’s and the Reality of Good and Evil",
+  "_reviewed": true
+ },
+ {
+  "id": "t7",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "In Muslim 2953, what is meant by 'your Hour' when the Prophet spoke about the boy living until old age?",
+    "answer": "It meant their death, not the greater Hour which is the Day of Resurrection. Al-Qaadi said 'your Hour' meant that that generation would die, or that those who were being addressed would die.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What happened during Alexander the Great's siege of Gaza?",
+    "answer": "Alexander the Great began the siege of it in the fall of 332 BC, and the city's defenses held out for two full months before the numerical and military superiority of the Macedonian army led to the fall of the city.",
+    "ts": 60
+   }
+  ],
+  "query": "What did he do after it?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "captured",
+   "brought to Alexander",
+   "refused to kneel"
+  ],
+  "_thread": "Alexander the Great & Gaza",
+  "_reviewed": true
+ },
+ {
+  "id": "t8",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What are the references in the section References for Critical Questions for the Early High Christology?",
+    "answer": "The text lists References for Critical Questions for the Early High Christology, including Wilhelm Bousset, Burton Mack, James Dunn, Maurice Casey, A. E. Harvey, Jonathan Z. Smith, Paula Fredriksen, Larry W. Hurtado, Richard Bauckham, Michael Bird, and Michael Foucault.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "If Allah created everything perfectly, why are there defects in creation?",
+    "answer": "“He perfected everything He created” means Allah created everything with precision, wisdom, and perfect measure, not that every created thing must be free from every visible defect. The perfection meant here is precision, proportion, wisdom, suitability, and purpose, while the defect is in the created thing when compared to health, beauty, or physical completion.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "According to scholars' confessions about the divinity of Jesus, did Jesus directly say about himself that he was God?",
+    "answer": "Jesus did not directly say about himself that he was God.",
+    "ts": 120
+   }
+  ],
+  "query": "What about the definition of ethnicity and identity factors?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "ethnic group",
+   "eight key identity factors"
+  ],
+  "_thread": "References for Critical Questions for the Early High Christology",
+  "_reviewed": true
+ },
+ {
+  "id": "t9",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the Aqeedah of Sufyan ibn Uyaynah say about the Sunnah?",
+    "answer": "The Sunnah is 10. Whoever has them has completed the Sunnah, and whoever abandons any of them has abandoned the Sunnah.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "What defined the political and social structure of pre-Islamic Arabia (Jāhiliyyah)?",
+    "answer": "Pre-Islamic Arabia (Jāhiliyyah) was a society organized around tribes (qabilah) with no centralized state, where loyalty and justice were based on kinship solidarity (asabiyyah) and blood feuds, and the Kaaba functioned as a religious center, pilgrimage site, and neutral trade zone.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "What is the Aqeedah of Waki' ibn Al Jarrah regarding whoever claims that the Qur'an is created?",
+    "answer": "Waki' ibn Al Jarrah said that whoever claims that the Qur'an is created has claimed that it is muhdath. He is to be asked to repent, and if he repents it is accepted from him, otherwise his neck is to be struck.",
+    "ts": 120
+   }
+  ],
+  "query": "What does that say about the Qur’an?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "The Qur’an is the speech of Allah."
+  ],
+  "_thread": "Aqeedah of Sufyan ibn Uyaynah",
+  "_reviewed": true
+ },
+ {
+  "id": "t11",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "Who are Qadianis?",
+    "answer": "Qadianis, also known as \"Ahmadis\" are adherents of a sect of Islam (called Ahmadiyya) that believe in a prophet who came after Muhammad by the name of Mirza Ghulam Ahmad in the late 1800s in India, during the time of the British colonization.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What is the hands position in Salah?",
+    "answer": "Placing your hands anywhere is fine. But the sunnah is to place your hand on your chest, to put it on the lower end of your chest (i.e xiphoid process), or near it, not above the chest or on the upper chest.",
+    "ts": 60
+   }
+  ],
+  "query": "What about the exact spot on the chest?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "the sunnah is to place your hand on your chest",
+   "lower end of your chest (i.e xiphoid process)",
+   "not above the chest or on the upper chest"
+  ],
+  "_thread": "Hands Position in Salah",
+  "_reviewed": true
+ },
+ {
+  "id": "t12",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What did Muḥammad ibn Sīrīn say in the jarḥ of ʿIkrimah mawlā Ibn ʿAbbās?",
+    "answer": "Muḥammad ibn Sīrīn said: \"He was a liar (kadhdhāb) [or: what prevents me from narrating from him is that he is a liar].\"",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Where and when was the bilingual Greek-Carian inscription at Kaunos found?",
+    "answer": "In 1996 a bilingual Greek-Carian inscription was found at Kaunos, in Caria, in the harbour area behind the Stoa.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What does Ibn al Qayyim say about Allah's wisdom and the reality of good and evil — are goodness and evil real qualities of actions that human reason can recognise independently of revelation?",
+    "answer": "Goodness and evil are real qualities of actions themselves, not qualities that arise solely because an action has been commanded or prohibited. Allah has placed within human reason and the fitrah the ability to recognise these distinctions, so sound reason can distinguish justice from oppression, truthfulness from lying, and righteousness from wrongdoing.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "In 1938, Benito Mussolini institutionalized antisemitism in Italy with the Racial Laws; what historical event did they culminate in according to the text?",
+    "answer": "In 1938, Benito Mussolini institutionalized antisemitism in his country with the Racial Laws, setting in motion events that culminated in the Holocaust in Italy.",
+    "ts": 180
+   }
+  ],
+  "query": "What did Yaḥyā ibn Saʿīd al-Anṣārī say about him?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "Yaḥyā ibn Saʿīd al-Anṣārī",
+   "He was a liar",
+   "kāna kadhdhāban"
+  ],
+  "_thread": "Jarḥ of ʿIkrimah mawlā Ibn ʿAbbās",
+  "_reviewed": true
+ },
+ {
+  "id": "t13",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the consciousness-causes-collapse interpretation of quantum mechanics claim about the necessity of a conscious observer?",
+    "answer": "The consciousness-causes-collapse interpretation of quantum mechanics holds that a quantum system remains in a superposition of possible states until it is observed by a conscious mind, at which point the wavefunction collapses into a single definite outcome.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What is the Aqeedah of Waki' ibn Al Jarrah regarding whoever claims that the Qur'an is created?",
+    "answer": "Waki' ibn Al Jarrah said that whoever claims that the Qur'an is created has claimed that it is muhdath. He is to be asked to repent, and if he repents it is accepted from him, otherwise his neck is to be struck.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "How did Mirza Ghulam Ahmad of Qadian die?",
+    "answer": "Mirza Ghulam Ahmad died of Cholera.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "Does anger prevent divorce from taking effect, and does a husband saying “I will divorce you” count as a divorce?",
+    "answer": "Anger does not prevent the occurrence of divorce, and the divorce issued by an angry person is valid unless his anger reaches a level where he is no longer aware of what he is saying. Saying “I will divorce you” using the future tense is not considered a clear and explicit statement of divorce, so divorce does not take effect unless he intended to issue a divorce by it.",
+    "ts": 180
+   }
+  ],
+  "query": "What did he say about someone who doubts it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "speech of Allah",
+   "not created",
+   "disbeliever"
+  ],
+  "_thread": "Aqeedah of Waki' ibn Al Jarrah رَحِمَهُ ٱللَّٰهُ",
+  "_reviewed": true
+ },
+ {
+  "id": "t14",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "Where and when was the bilingual Greek-Carian inscription at Kaunos found?",
+    "answer": "In 1996 a bilingual Greek-Carian inscription was found at Kaunos, in Caria, in the harbour area behind the Stoa.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What was the ta'dil of Salamah ibn al-Faḍl al-Abrash according to the scholars?",
+    "answer": "Ahmad ibn Hanbal said, 'I know nothing but good about him,' Yahya ibn Ma'in said he was trustworthy, and Ibn Sa'd said he was trustworthy and truthful.",
+    "ts": 60
+   }
+  ],
+  "query": "What about his reliability regarding Ibn Isḥāq?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "more reliable regarding Ibn Isḥāq",
+   "Baghdad to Khurasan"
+  ],
+  "_thread": "Ta'dil of Salamah ibn al-Faḍl",
+  "_reviewed": true
+ },
+ {
+  "id": "t17",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the text say about Quran 4:64?",
+    "answer": "The text discusses 4:64: the meaning of 'if they, when they wronged themselves, had come to you' is that they would have found Allah Accepting of repentance, Merciful.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What does Ibn Taymiyyah say about whether a non-existent possible thing possesses any positive attribute?",
+    "answer": "Ibn Taymiyyah says that a non-existent possible thing possesses no positive attribute whatsoever, so it cannot be described by any positive attribute.",
+    "ts": 60
+   }
+  ],
+  "query": "What does the text say about that?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "threw himself onto the Prophet's grave",
+   "forgiveness had been granted to him"
+  ],
+  "_thread": "Quran 4:64",
+  "_reviewed": true
+ },
+ {
+  "id": "t18",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What do the accounts of Deobandi elders in Arwaah e salasa and Qisas al akaabir reveal about their knowledge of the unseen?",
+    "answer": "According to Arwaah e salasa, Shah Abdul Rahim Sahib correctly predicted whether a pregnant woman's child would be a boy or girl, and Qisas al akaabir records Haji Sahib knowing from Allah that Maulana Muzaffar Hussain Sahib would die in Medina.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What does Graeco-Roman Cosmology involve regarding Greek cosmological enquiry?",
+    "answer": "Greek cosmological enquiry, from the sixth century BCE onwards, was based on the recognition that the external universe is a well-ordered system and the conviction that this order is open to rational analysis and explanation.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "How did Mirza Ghulam Ahmad of Qadian die?",
+    "answer": "Mirza Ghulam Ahmad died of Cholera.",
+    "ts": 120
+   }
+  ],
+  "query": "What was it based on?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "well-ordered system",
+   "rational analysis"
+  ],
+  "_thread": "Graeco-Roman Cosmology (Edward Adams)",
+  "_reviewed": true
+ },
+ {
+  "id": "t19",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What are the different opinions about Satan urinating in his ear in Bukhari 1144?",
+    "answer": "There are different opinions regarding the urine of Satan: it has been said it is literal, with scholars like Al-Qurtubi stating there is no objection because there is no evidence to the contrary, and another opinion suggests it is a metaphor for blocking Satan's ear when someone neglects prayer. Some also interpret it as a symbol of Satan's disdain or his control over an individual, treating them like a vessel meant for urination.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What does the Aqeedah of Sufyan ibn Uyaynah say about the Sunnah?",
+    "answer": "The Sunnah is 10. Whoever has them has completed the Sunnah, and whoever abandons any of them has abandoned the Sunnah.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "In A SHORT CRITIQUE OF MODERN PHILOSOPHY OF SCIENCE THROUGH TAYMIYYAN LENS, who does the author say discussed Epistemology and Empiricism while most Europeans were still captives of the Scholastic views of Christianity and Peripatetic philosophy?",
+    "answer": "It is the Muslim scholars who discussed Epistemology and Empiricism whilst most of the Europeans at the time were still captives of the Scholastic views of Christianity and Peripatetic philosophy.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "In Eastern Arabia in the Bronze Age, which civilization made the island of Bahrain its capital?",
+    "answer": "Dilmun made the island of Bahrain its capital and extended from present-day Kuwait and the eastern coasts of Saudi Arabia all the way to Qatar.",
+    "ts": 180
+   }
+  ],
+  "query": "Why did it emerge as a major trading point?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   3
+  ],
+  "gold_keywords": [
+   "strategic location linking Sumer and the Indus Valley",
+   "ease of anchorage for ships",
+   "abundance of its groundwater"
+  ],
+  "_thread": "Eastern Arabia in the Bronze Age",
+  "_reviewed": true
+ },
+ {
+  "id": "t20",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What do the accounts of Deobandi elders in Arwaah e salasa and Qisas al akaabir reveal about their knowledge of the unseen?",
+    "answer": "According to Arwaah e salasa, Shah Abdul Rahim Sahib correctly predicted whether a pregnant woman's child would be a boy or girl, and Qisas al akaabir records Haji Sahib knowing from Allah that Maulana Muzaffar Hussain Sahib would die in Medina.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Do we know how the apostles died?",
+    "answer": "We don't know how any of the apostles have died. We know that they did die, but \"how they died\" is impossible to answer.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In Eastern Arabia in the Bronze Age, which civilization made the island of Bahrain its capital?",
+    "answer": "Dilmun made the island of Bahrain its capital and extended from present-day Kuwait and the eastern coasts of Saudi Arabia all the way to Qatar.",
+    "ts": 120
+   }
+  ],
+  "query": "What was Haji Sahib's initial reply when asked about it?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "How should I know?",
+   "You will indeed die in Medina."
+  ],
+  "_thread": "The Elder's of Deoband and the Knowledge of unseen?",
+  "_reviewed": true
+ },
+ {
+  "id": "t22",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "In Bukhari 3310, 3311, what did Abu Lubabah tell Ibn Omar the Prophet said about killing snakes?",
+    "answer": "Abu Lubabah told him that the Prophet said: Do not kill the snake, for every tailless snake with two white spots causes miscarriage and blindness, so kill it.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "What was the ta'dil of Salamah ibn al-Faḍl al-Abrash according to the scholars?",
+    "answer": "Ahmad ibn Hanbal said, 'I know nothing but good about him,' Yahya ibn Ma'in said he was trustworthy, and Ibn Sa'd said he was trustworthy and truthful.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What did Abu Saeed al Khudri narrate about seeing our Lord, and what comparison did the Prophet make to the sun and moon?",
+    "answer": "Abu Saeed al Khudri narrated the question 'will we see our Lord' asked to the Prophet. The Prophet said they would not have difficulty seeing Him, just as they do not have difficulty seeing the sun at midday or seeing the full moon.",
+    "ts": 120
+   }
+  ],
+  "query": "What about on the Day of Resurrection?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "will we see our Lord on the Day of Resurrection",
+   "Then you will see Him like that"
+  ],
+  "_thread": "Aqeedah of Abu Saeed al Khudri رَضِيَ ٱللَّٰهُ عَنْهُ",
+  "_reviewed": true
+ },
+ {
+  "id": "t23",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "According to scholars' confessions about the divinity of Jesus, did Jesus directly say about himself that he was God?",
+    "answer": "Jesus did not directly say about himself that he was God.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What does the Aqeedah of Sufyan ibn Uyaynah say about the Sunnah?",
+    "answer": "The Sunnah is 10. Whoever has them has completed the Sunnah, and whoever abandons any of them has abandoned the Sunnah.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "In Robert Hoyland's historical context of Theodotus, who effectively controlled North Mesopotamia during the forty years from 640 to 80?",
+    "answer": "For the next forty years North Mesopotamia was effectively under the control of Caliph Muʿawiya I. He was the governor of Syria for twenty years (640–60) and ruler of the Islamic Empire (i.e. caliph) for the following twenty years (661–80).",
+    "ts": 120
+   }
+  ],
+  "query": "What did the people of his village find in him instead?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "messianic material",
+   "revolutionary prophet"
+  ],
+  "_thread": "Confessions of scholars about the divinity of Jesus",
+  "_reviewed": true
+ },
+ {
+  "id": "t24",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "Who are Qadianis?",
+    "answer": "Qadianis, also known as \"Ahmadis\" are adherents of a sect of Islam (called Ahmadiyya) that believe in a prophet who came after Muhammad by the name of Mirza Ghulam Ahmad in the late 1800s in India, during the time of the British colonization.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What were the laws against astrologers and magicians before the fourth century according to the text?",
+    "answer": "Laws prohibiting and limiting harmful magic predate Christian times, and emperors like Vespasian and Domitian expelled philosophers in the context of bans on magic and astrology, though blanket bans were rarely enforced and edicts were temporary and regionally limited.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "According to Ibn al-Qayyim, what are the categories of disbelievers in the ruling of the blood of disbelievers?",
+    "answer": "Disbelievers are either people of war (Ahl al-Harb) or people under covenant (Ahl al-'Ahd). Those under covenant are of three categories: People of dhimma, People of truce, and People granted security.",
+    "ts": 120
+   }
+  ],
+  "query": "What is it that all three have in common?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "they have protection"
+  ],
+  "_thread": "The Ruling of the Blood of Disbelievers",
+  "_reviewed": true
+ },
+ {
+  "id": "t25",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "How is logic defined in the text?",
+    "answer": "Logic is or ought to be the study of this process by which the mind strives for grasping this intelligible reality in its full relation: in thought and in thing, in mind and world, and in the possible connections between the two.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "If Allah created everything perfectly, why are there defects in creation?",
+    "answer": "“He perfected everything He created” means Allah created everything with precision, wisdom, and perfect measure, not that every created thing must be free from every visible defect. The perfection meant here is precision, proportion, wisdom, suitability, and purpose, while the defect is in the created thing when compared to health, beauty, or physical completion.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "What does the consciousness-causes-collapse interpretation of quantum mechanics claim about the necessity of a conscious observer?",
+    "answer": "The consciousness-causes-collapse interpretation of quantum mechanics holds that a quantum system remains in a superposition of possible states until it is observed by a conscious mind, at which point the wavefunction collapses into a single definite outcome.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "According to scholars' confessions about the divinity of Jesus, did Jesus directly say about himself that he was God?",
+    "answer": "Jesus did not directly say about himself that he was God.",
+    "ts": 180
+   }
+  ],
+  "query": "What about someone with sickness or a missing limb — does that contradict it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "missing limb",
+   "does not contradict",
+   "good and fitting form"
+  ],
+  "_thread": "If Allah Created Everything Perfectly Why Is There Defects In Creation",
+  "_reviewed": true
+ },
+ {
+  "id": "t26",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the Aqeedah of Waki' ibn Al Jarrah regarding whoever claims that the Qur'an is created?",
+    "answer": "Waki' ibn Al Jarrah said that whoever claims that the Qur'an is created has claimed that it is muhdath. He is to be asked to repent, and if he repents it is accepted from him, otherwise his neck is to be struck.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In Bukhari 3310, 3311, what did Abu Lubabah tell Ibn Omar the Prophet said about killing snakes?",
+    "answer": "Abu Lubabah told him that the Prophet said: Do not kill the snake, for every tailless snake with two white spots causes miscarriage and blindness, so kill it.",
+    "ts": 60
+   }
+  ],
+  "query": "What is that one with two stripes?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "Ibn Abd al-Barr",
+   "two white lines on its back"
+  ],
+  "_thread": "Bukhari 3310, 3311",
+  "_reviewed": true
+ },
+ {
+  "id": "t27",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "In Bukhari 3310, 3311, what did Abu Lubabah tell Ibn Omar the Prophet said about killing snakes?",
+    "answer": "Abu Lubabah told him that the Prophet said: Do not kill the snake, for every tailless snake with two white spots causes miscarriage and blindness, so kill it.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Who are Qadianis?",
+    "answer": "Qadianis, also known as \"Ahmadis\" are adherents of a sect of Islam (called Ahmadiyya) that believe in a prophet who came after Muhammad by the name of Mirza Ghulam Ahmad in the late 1800s in India, during the time of the British colonization.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What curse did Ali utter against his followers in Sermon #67?",
+    "answer": "He said, \"May Allah disgrace your faces and destroy you,\" and stated that they do not understand the right as they understand the wrong.",
+    "ts": 120
+   }
+  ],
+  "query": "Where does its name come from?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "Qadian",
+   "northern India"
+  ],
+  "_thread": "Who Are Qadianis?",
+  "_reviewed": true
+ },
+ {
+  "id": "t28",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What does Graeco-Roman Cosmology involve regarding Greek cosmological enquiry?",
+    "answer": "Greek cosmological enquiry, from the sixth century BCE onwards, was based on the recognition that the external universe is a well-ordered system and the conviction that this order is open to rational analysis and explanation.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "How is logic defined in the text?",
+    "answer": "Logic is or ought to be the study of this process by which the mind strives for grasping this intelligible reality in its full relation: in thought and in thing, in mind and world, and in the possible connections between the two.",
+    "ts": 60
+   }
+  ],
+  "query": "Why has it long been considered a liberal art?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "LIBERAL ART",
+   "free the mind"
+  ],
+  "_thread": "LOGIC",
+  "_reviewed": true
+ },
+ {
+  "id": "t31",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "Why does the text say we cannot be certain about Lucy, even of her existence?",
+    "answer": "The text says establishing major theories about Lucy is unjustified because we are basically not facing a complete fossil, and only about 40 percent of Lucy has been found, a percentage that does not allow for building major hypotheses on it. It also says the bones were scattered in a hill and in different places, raising a serious question about whether the fossil is of one individual or even one species or several species.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In Muslim 2953, what is meant by 'your Hour' when the Prophet spoke about the boy living until old age?",
+    "answer": "It meant their death, not the greater Hour which is the Day of Resurrection. Al-Qaadi said 'your Hour' meant that that generation would die, or that those who were being addressed would die.",
+    "ts": 60
+   }
+  ],
+  "query": "What are the three things it can refer to?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "the greater Hour",
+   "the middle Hour",
+   "the lesser hour"
+  ],
+  "_thread": "Muslim 2953",
+  "_reviewed": true
+ },
+ {
+  "id": "t32",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "In PASHU BALI, where should the cooked head of the goat divided into five parts be placed?",
+    "answer": "Paanch bhaagon me vibhajit is bakre ke pake hue sir ko purv disha me rakho.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What do the accounts of Deobandi elders in Arwaah e salasa and Qisas al akaabir reveal about their knowledge of the unseen?",
+    "answer": "According to Arwaah e salasa, Shah Abdul Rahim Sahib correctly predicted whether a pregnant woman's child would be a boy or girl, and Qisas al akaabir records Haji Sahib knowing from Allah that Maulana Muzaffar Hussain Sahib would die in Medina.",
+    "ts": 60
+   },
+   {
+    "user": "u2",
+    "question": "What does the text say about Quran 4:64?",
+    "answer": "The text discusses 4:64: the meaning of 'if they, when they wronged themselves, had come to you' is that they would have found Allah Accepting of repentance, Merciful.",
+    "ts": 120
+   }
+  ],
+  "query": "And where should its waist meat be placed?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   0
+  ],
+  "gold_keywords": [
+   "kamar ke pake hue maans",
+   "pashchim disha"
+  ],
+  "_thread": "PASHU BALI",
+  "_reviewed": true
+ },
+ {
+  "id": "t33",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is the hands position in Salah?",
+    "answer": "Placing your hands anywhere is fine. But the sunnah is to place your hand on your chest, to put it on the lower end of your chest (i.e xiphoid process), or near it, not above the chest or on the upper chest.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "What are the references in the section References for Critical Questions for the Early High Christology?",
+    "answer": "The text lists References for Critical Questions for the Early High Christology, including Wilhelm Bousset, Burton Mack, James Dunn, Maurice Casey, A. E. Harvey, Jonathan Z. Smith, Paula Fredriksen, Larry W. Hurtado, Richard Bauckham, Michael Bird, and Michael Foucault.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "Does Quran verse 5:47 confirming the Bible negate the Islamic claim that the Tawrat and Injeel were falsified?",
+    "answer": "No, 5:47 does not negate the claim that these books have been falsified, because the fact that the Tawrat and the Injeel have been falsified does not mean that each and every word in them was falsified.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "In Bukhari 3310, 3311, what did Abu Lubabah tell Ibn Omar the Prophet said about killing snakes?",
+    "answer": "Abu Lubabah told him that the Prophet said: Do not kill the snake, for every tailless snake with two white spots causes miscarriage and blindness, so kill it.",
+    "ts": 180
+   }
+  ],
+  "query": "What is an example of something in it that was not falsified?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "stoning to death",
+   "existed in the Torah"
+  ],
+  "_thread": "Quran confirms \"Bible\" (Islamic Dilemma)",
+  "_reviewed": true
+ },
+ {
+  "id": "t34",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What is a priori knowledge?",
+    "answer": "A priori knowledge is knowledge that begins with sensation but is not derived from it, or knowledge that exists prior to sensation altogether. It is knowledge that is independent of experience and all sensory impressions; that is, it precedes experience and sensation.",
+    "ts": 0
+   },
+   {
+    "user": "u2",
+    "question": "How is logic defined in the text?",
+    "answer": "Logic is or ought to be the study of this process by which the mind strives for grasping this intelligible reality in its full relation: in thought and in thing, in mind and world, and in the possible connections between the two.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "Does anger prevent divorce from taking effect, and does a husband saying “I will divorce you” count as a divorce?",
+    "answer": "Anger does not prevent the occurrence of divorce, and the divorce issued by an angry person is valid unless his anger reaches a level where he is no longer aware of what he is saying. Saying “I will divorce you” using the future tense is not considered a clear and explicit statement of divorce, so divorce does not take effect unless he intended to issue a divorce by it.",
+    "ts": 120
+   }
+  ],
+  "query": "What if he didn't intend it?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   2
+  ],
+  "gold_keywords": [
+   "does not take effect unless he intended to issue a divorce by it",
+   "commonly understood in customary usage to mean an immediate divorce"
+  ],
+  "_thread": "Effect of Anger on Divorce and Whether Saying “I Will Divorce You” Counts as Divorce",
+  "_reviewed": true
+ },
+ {
+  "id": "t37",
+  "split": "test",
+  "history": [
+   {
+    "user": "u2",
+    "question": "What does the Aqeedah of Sufyan ibn Uyaynah say about the Sunnah?",
+    "answer": "The Sunnah is 10. Whoever has them has completed the Sunnah, and whoever abandons any of them has abandoned the Sunnah.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "Why does the text say we cannot be certain about Lucy, even of her existence?",
+    "answer": "The text says establishing major theories about Lucy is unjustified because we are basically not facing a complete fossil, and only about 40 percent of Lucy has been found, a percentage that does not allow for building major hypotheses on it. It also says the bones were scattered in a hill and in different places, raising a serious question about whether the fossil is of one individual or even one species or several species.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "Does Quran verse 5:47 confirming the Bible negate the Islamic claim that the Tawrat and Injeel were falsified?",
+    "answer": "No, 5:47 does not negate the claim that these books have been falsified, because the fact that the Tawrat and the Injeel have been falsified does not mean that each and every word in them was falsified.",
+    "ts": 120
+   }
+  ],
+  "query": "What about that scattering - what did the discoverer say about it?",
+  "query_user": "u1",
+  "query_ts": 210,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "not found in one place",
+   "higher up the slope",
+   "no mold around them"
+  ],
+  "_thread": "Lucy",
+  "_reviewed": true
+ },
+ {
+  "id": "t38",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What is a priori knowledge?",
+    "answer": "A priori knowledge is knowledge that begins with sensation but is not derived from it, or knowledge that exists prior to sensation altogether. It is knowledge that is independent of experience and all sensory impressions; that is, it precedes experience and sensation.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "How is logic defined in the text?",
+    "answer": "Logic is or ought to be the study of this process by which the mind strives for grasping this intelligible reality in its full relation: in thought and in thing, in mind and world, and in the possible connections between the two.",
+    "ts": 60
+   },
+   {
+    "user": "u1",
+    "question": "What do the accounts of Deobandi elders in Arwaah e salasa and Qisas al akaabir reveal about their knowledge of the unseen?",
+    "answer": "According to Arwaah e salasa, Shah Abdul Rahim Sahib correctly predicted whether a pregnant woman's child would be a boy or girl, and Qisas al akaabir records Haji Sahib knowing from Allah that Maulana Muzaffar Hussain Sahib would die in Medina.",
+    "ts": 120
+   },
+   {
+    "user": "u1",
+    "question": "What are the different opinions about Satan urinating in his ear in Bukhari 1144?",
+    "answer": "There are different opinions regarding the urine of Satan: it has been said it is literal, with scholars like Al-Qurtubi stating there is no objection because there is no evidence to the contrary, and another opinion suggests it is a metaphor for blocking Satan's ear when someone neglects prayer. Some also interpret it as a symbol of Satan's disdain or his control over an individual, treating them like a vessel meant for urination.",
+    "ts": 180
+   }
+  ],
+  "query": "What did Al-Qurtubi say about it?",
+  "query_user": "u1",
+  "query_ts": 270,
+  "needed": [
+   3
+  ],
+  "gold_keywords": [
+   "no objection",
+   "no evidence to the contrary"
+  ],
+  "_thread": "Bukhari 1144 (Satan Urinating)",
+  "_reviewed": true
+ },
+ {
+  "id": "t40",
+  "split": "test",
+  "history": [
+   {
+    "user": "u1",
+    "question": "What does the consciousness-causes-collapse interpretation of quantum mechanics claim about the necessity of a conscious observer?",
+    "answer": "The consciousness-causes-collapse interpretation of quantum mechanics holds that a quantum system remains in a superposition of possible states until it is observed by a conscious mind, at which point the wavefunction collapses into a single definite outcome.",
+    "ts": 0
+   },
+   {
+    "user": "u1",
+    "question": "In Robert Hoyland's historical context of Theodotus, who effectively controlled North Mesopotamia during the forty years from 640 to 80?",
+    "answer": "For the next forty years North Mesopotamia was effectively under the control of Caliph Muʿawiya I. He was the governor of Syria for twenty years (640–60) and ruler of the Islamic Empire (i.e. caliph) for the following twenty years (661–80).",
+    "ts": 60
+   }
+  ],
+  "query": "What did he do before he died in April 680?",
+  "query_user": "u1",
+  "query_ts": 150,
+  "needed": [
+   1
+  ],
+  "gold_keywords": [
+   "his son Yazid",
+   "succeed him as caliph",
+   "April 680"
+  ],
+  "_thread": "Historical Context of Theodotus (Robert Hoyland)",
+  "_reviewed": true
+ }
+]
