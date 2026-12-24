@@ -1,54 +1,135 @@
-# History-aware RAG Discord assistant: C1–C5 demo
+# History-Aware RAG Discord Assistant
 
-```
-pip install -r requirements.txt
-python eval.py --split all --show-answers     # runs C1..C5 offline (hash embedder + mock LLM)
-python tune_weights.py                        # learn weights on DEV  -> data/weights.json
-python eval.py --split test                   # report on TEST only   -> results/summary.csv, table.tex
-DISCORD_TOKEN=... python bot.py               # /ask  /compare  /config  /clearhistory
-```
-Real runs: `pip install sentence-transformers` (auto-used), `LLM_BACKEND=ollama OLLAMA_MODEL=llama3.2` or
-`LLM_BACKEND=openai OPENAI_API_KEY=... LLM_MODEL=...` (any OpenAI-compatible endpoint, `OPENAI_BASE_URL` optional).
+A Discord assistant that answers questions from a knowledge base and tries to use only the earlier messages that a new question needs. It compares five setups to measure what conversation history adds to Retrieval-Augmented Generation (RAG).
+
+Third-year project, in progress.
 
 ## The five configurations (`har/pipeline.py`)
-| | LLM | RAG | history given to the prompt |
+
+| | Name | Retrieval | History given to the model |
 |---|---|---|---|
-| C1 | yes | no | none |
-| C2 | yes | yes | none |
-| C3 | yes | yes | all previous turns of the channel |
-| C4 | yes | yes | last k turns (k=2) |
-| C5 | yes | yes | selected turns (equation 6–7) |
+| C1 | LLM only | no | none |
+| C2 | Standard RAG | yes | none |
+| C3 | RAG + full history | yes | all earlier turns in the channel |
+| C4 | RAG + last-k turns | yes | last 2 turns |
+| C5 | History-aware RAG | yes | selected turns |
 
-Same retriever, top-k and LLM for C2–C5. The retrieval query is the question plus the *user questions* of the history used.
+C2 to C5 use the same retriever, top-k and model. The search query is the new question plus the earlier questions of the history used.
 
-## Equations (also in `equations.tex`)
-For each stored turn i (question+answer, embedding e_ti) and the new query q:
+## How history is selected (C5)
 
-1. sim_i = max(0, cos(e_q, e_ti))
-2. rec_i = exp(−(t_now − t_i)/τ)
-3. φ(q) = 0.5·c(q) + 0.5·s(q)  (c = referring cue such as *it/that/those/what about*; s = query ≤ 8 words)
-4. fol_i = φ(q) if i is among the last L turns, else 0
-5. usr_i = 1 if the turn was by the same user (or thread), else 0
-6. **S_i = w_s·sim_i + w_r·rec_i + w_f·fol_i + w_u·usr_i**, w ≥ 0, Σw = 1
-7. Select turns with S_i ≥ θ, at most m, total tokens ≤ B_h (the "tokens left" factor is this budget constraint); keep them in chronological order.
+For each stored turn *i* and the new question *q*:
 
-## How to score (learn) the weights: do NOT guess them
-1. **Annotate** a set of multi-turn dialogues: for each final question, mark which earlier turns are *needed* (`needed` in `data/dialogues.json`) and the gold answer keywords. Aim for 100+ dialogues and also use TopiOCQA/QReCC.
-2. **Split** into dev (tuning) and test (final numbers). Tune on dev only, report on test only. With small data use k-fold cross-validation.
-3. **Method A, grid search** (`tune_weights.py --method grid`): try every weight vector on the simplex (step 0.1) and θ ∈ {0.05…0.40}; maximise
-   J = mean F1(selected, needed) − λ·(history tokens / B_h), λ = 0.1 (token-cost penalty). Fast, needs no LLM.
-4. **Method B, end-to-end** (`--objective e2e`): same grid, but J uses the final answer accuracy of C5 with the real LLM; slower, matches the real goal.
-5. **Method C, logistic regression** (`--method logreg`): each (query, turn) pair → features [sim, rec, fol, usr], label = needed; weights clipped ≥ 0 and normalised, θ chosen for best F1.
-6. **Ablation for the paper:** drop one feature at a time (set its weight 0, renormalise) and report accuracy/tokens; add sensitivity of τ, L, m, θ.
-7. Report the learned weights as a table and state which method and which data were used.
+1. `sim_i = max(0, cos(e_q, e_ti))`, how similar the turn is to the question
+2. `rec_i = exp(-(t_now - t_i) / τ)`, how recent it is
+3. `φ(q) = 0.5·c(q) + 0.5·s(q)`, where `c` is a referring word (*it, that, those, what about*) and `s` means the question has 8 words or fewer
+4. `fol_i = φ(q)` if the turn is among the last `L` turns, else 0
+5. `usr_i = 1` if the same user wrote the turn, else 0
+6. `S_i = w_s·sim_i + w_r·rec_i + w_f·fol_i + w_u·usr_i`, with all weights ≥ 0 and summing to 1
+7. Keep turns with `S_i ≥ θ`, at most `m` turns within the history token budget, in time order
 
-## Metrics (`har/metrics.py`)
-accuracy = all gold keywords present; relevance = cosine(answer, gold); latency = wall time; tokens = estimated prompt tokens (words×1.3);
-history recall/precision vs. annotated needed turns. **Faithfulness here is a lexical proxy**; use RAGAS (ref [11]) for the paper.
+Weights learned by grid search on the dev split (`data/weights.json`): similarity 0.7, recency 0.0, follow-up 0.1, same user 0.2, θ = 0.3.
 
-## IMPORTANT limits of this demo
-* The bundled dataset (13 chunks, 12 dialogues) and the **mock extractive LLM + hash embedder are only for demonstrating the pipeline**.
-  Numbers from them must NOT go into the paper. Replace with your real knowledge base, ≥50–100 annotated dialogues,
-  sentence-transformers and a real LLM, then run `eval.py` on the test split.
-* In the toy data the tuner drives w_fol to 0 and the grid has many ties (only 6 dev dialogues): a sign of too little data, not a finding.
-* `/compare` in Discord lets you show all five configurations live for the seminar demo.
+## Results
+
+29 test dialogues, from `results/summary.csv`:
+
+| Config | Accuracy | Keyword recall | Relevance | Faithfulness | History tokens | History precision | History recall |
+|---|---|---|---|---|---|---|---|
+| C1 | 0.00 | 0.06 | 0.24 | 0.03 | 0 | n/a | n/a |
+| C2 | 0.00 | 0.07 | 0.27 | 0.87 | 0 | n/a | n/a |
+| C3 | 0.28 | 0.34 | 0.34 | 0.92 | 196 | 0.38 | 1.00 |
+| C4 | 0.24 | 0.27 | 0.33 | 0.95 | 143 | 0.36 | 0.72 |
+| C5 | 0.31 | 0.34 | 0.39 | 0.91 | 93 | 0.69 | 0.90 |
+
+C5 used about half the history tokens of C3 and picked the needed turns more precisely. The accuracy difference is small: 9 correct answers for C5, 8 for C3 and 7 for C4, so it should not be read as a clear win on a test set of this size.
+
+* **Accuracy:** every gold keyword appears in the answer.
+* **Faithfulness:** a word-overlap estimate, not a model-based score such as RAGAS.
+
+## Setup
+
+```bash
+git clone https://github.com/mustafaansari4564/History_Aware_RAG.git
+cd History_Aware_RAG
+pip install -r requirements.txt
+```
+
+### 1. Build the knowledge base
+
+The library database, `data/kb.json` and the embeddings are **not included** because of their size. Build your own from a SQLite database:
+
+```bash
+python ingest_db.py library.db --list
+python ingest_db.py library.db --table chunks --columns thread_name,text --source-col thread_name
+```
+
+The second command expects a table `chunks` with columns `thread_name` and `text`; change the names to match your database. For the bot, you can instead set `KB_PATH` to a `.txt` or `.md` file.
+
+Embeddings use `sentence-transformers/all-MiniLM-L6-v2`. Without `sentence-transformers`, a simple hashing embedder is used instead.
+
+### 2. Create `.env`
+
+```
+DISCORD_TOKEN=your_bot_token
+
+# Model: mock (default, not a real model), ollama, or openai (any OpenAI-compatible API)
+LLM_BACKEND=ollama
+OLLAMA_MODEL=llama3.2
+
+# For LLM_BACKEND=openai
+# OPENAI_API_KEY=your_key
+# OPENAI_BASE_URL=
+# LLM_MODEL=
+```
+
+Optional settings: `KB_PATH`, `HISTORY_DB`, `WEIGHTS_PATH`, `OLLAMA_HOST`, `OLLAMA_TIMEOUT`, `LLM_MIN_INTERVAL` (seconds between calls) and `LLM_MAX_NEW_CALLS` (stop before a daily quota).
+
+### 3. Run the bot
+
+```bash
+python bot.py
+```
+
+| Command | What it does |
+|---|---|
+| `/ask question` | Answers with the server's active setup (C5 by default) |
+| `/compare question` | Shows all five setups side by side |
+| `/config mode` | Changes the active setup (needs Manage Server) |
+| `/clearhistory` | Deletes this channel's stored turns |
+
+The bot saves each question, answer and user ID in `history.db`. Do not upload that file.
+
+## Run the evaluation
+
+```bash
+python tune_weights.py                                            # learn weights on the dev split
+python tune_weights.py --method logreg --out data/weights_logreg.json
+python eval.py --split test                                       # report on the test split
+```
+
+`data/dialogues.json` has 54 reviewed multi-turn dialogues (25 dev, 29 test). To draft a new set from your own database (it needs the `chunks` table above):
+
+```bash
+python make_dialogues.py library.db --n 80   # drafts with an LLM
+# review data/dialogues_review.csv
+python apply_review.py                       # writes data/dialogues.json
+```
+
+## Files
+
+```
+bot.py              Discord commands
+har/pipeline.py     the five configurations
+har/selector.py     history scoring and selection
+har/store.py        knowledge base and history storage
+har/embed.py        embedders
+har/llm.py          model back-ends and answer cache
+har/metrics.py      evaluation metrics
+ingest_db.py        database to knowledge base
+make_dialogues.py   draft evaluation dialogues
+apply_review.py     keep the approved dialogues
+tune_weights.py     learn the selection weights
+eval.py             run C1 to C5 and save the results
+equations.tex       the equations in LaTeX
+```
