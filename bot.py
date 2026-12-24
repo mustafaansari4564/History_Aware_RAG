@@ -22,7 +22,7 @@ kb = KnowledgeBase.from_file(os.getenv("KB_PATH", "data/kb.json"), emb)
 store = HistoryStore(emb, os.getenv("HISTORY_DB", "history.db"))
 wpath = os.getenv("WEIGHTS_PATH", "data/weights.json")
 weights = Weights(**json.load(open(wpath, encoding="utf-8"))) if os.path.exists(wpath) else Weights()
-asst = Assistant(kb, store, emb, get_llm())
+asst = Assistant(kb, store, emb, get_llm(), weights)
 lock = threading.Lock()                      # one pipeline call at a time (shared SQLite connection)
 active = {}                                  # guild_id -> config key
 
